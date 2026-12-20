@@ -15,6 +15,8 @@ python -B extended/reproduce_tables.py --output ../recheck
 
 The first command verifies lengths and SHA-256 digests against `package_files.csv`. The second reconstructs 29 tables from the supplied numerical results, checks the ten regenerated Abaqus input decks against their recorded digests and writes `../recheck/table_checks.csv`. It compares headers, row order and text fields exactly. Both the absolute and relative tolerances for numeric fields are 1e-10. This stage uses retained results, including the Abaqus roots. It launches no finite element solver. The sections below describe separate solver reruns.
 
+For Tables S22–S24, the geometric work test, the brace stiffness distribution and Figure 7, see the sections on independent tower solutions, modal interpolation, member scales and Figure 7 below.
+
 ## C005 spring ranges
 
 Run `python -B range_example.py` to read `extended/mechanics/results/c005_rectangles.csv` and print the results for equilibrium at both mesh densities and for the fixed-force field P0 at four subsegments. The script uses the Python standard library.
@@ -35,7 +37,7 @@ For each pair the product ratio is `p = HL × LH / (LL × HH)`. With minimum and
 
 ## Article figures and design identifiers
 
-[extended/figure_map.csv](extended/figure_map.csv) links Figs. 1–6 and S1–S15 to their native sources. The source stems for Figs. 1–5 use assets F01, F16, F17, F21 and F22. Append `.pptx` for F01 and `.fig` for each MATLAB asset. Figure 6 uses a Python script. The `PowerPointPanel` and `VectorAdjustment` columns identify separate schematic sources and vector processing steps. Instructions for all figure types appear at the end of this guide.
+[extended/figure_map.csv](extended/figure_map.csv) links Figs. 1–7 and S1–S15 to their native sources. The source stems for Figs. 1–5 use assets F01, F16, F17, F21 and F22. Append `.pptx` for F01 and `.fig` for each MATLAB asset. Figure 6 uses a Python script. Figure 7 is an editable PowerPoint drawing of the modal data. The `PowerPointPanel` and `VectorAdjustment` columns identify separate schematic sources and vector processing steps. See the artwork and Figure 7 sections for export instructions.
 
 - The main set comprises 48 fixed section assignments across eight geometry blocks (D01–D04 and V01–V04), three panel counts per block and two layouts per count. In `D04_N03_T1`, D04 identifies the block, N03 denotes three panels and T1 denotes X3 bracing. T4 denotes Λ bracing. The selected assignments are listed in `results/mass_analysis/section_vectors.csv`.
 - C005 is a separate reference geometry in the 40-pair study. Its two layouts provide the detailed stiffness grids and independent solver comparisons. The D labels in `inputs/inherited_prediction` belong to a separate training set.
@@ -326,3 +328,112 @@ python -B extended/make_vectors.py --root ../recheck --out ../recheck/vectors
 ```
 
 The 15 PDF files in `extended/PDF_inputs` are fixed vector exports for layout processing. The script checks their SHA-256 digests because text placement depends on the original PDF streams. It adjusts Figs. S2, S5 and S13–S15, copies the other ten unchanged and checks all 52 panel labels. The final command creates SVG and EMF files for Fig. 6 and the five adjusted supplementary figures. The filenames follow the article numbering.
+
+
+## Independent B33 comparison for four selected towers
+
+The `extended/independent_towers` directory contains four equilibrium settings for each of D02 with six panels and X3 bracing, D03 with four panels and X3 bracing, and V03 with four panels and either layout. The first letter of LL, HL, LH or HH denotes axis 2 and the second denotes axis 3. The low and high stiffnesses are 2500 and 25000 kN m/rad. Each case uses LC3 at 30 degrees and eight elements per physical span. These cases were selected after the original calculations.
+
+From the data archive root use the following PowerShell commands to reconstruct the comparison tables with the stored signed roots and displacements. Use a new working directory outside the archive. This step requires Python 3.10 or later with its standard library.
+
+```powershell
+$root = (Get-Location).Path
+$code = Join-Path $root 'extended/independent_towers'
+$work = Join-Path (Split-Path $root -Parent) 'tower_comparison'
+python -B "$code/compare_towers.py" --root "$root" --work "$work" --tables-only
+```
+
+For a fresh calculation set `root` to the absolute path of the data archive and `work` to a new directory outside it. Run the following in MATLAB R2024b.
+
+```matlab
+addpath(fullfile(root,'extended','independent_towers'));
+make_tower_decks(root,work);
+reference_modes(root,work);
+```
+
+The generator imports the selected sections, coordinates, local axes, material constants and load rows. Abaqus B33 beams share translations at the joints. Where a connection allows relative rotation, the input defines a duplicate beam end and projects its rotation relative to the joint onto each local bending axis. Separate SPRING1 elements act on these projections in N mm/rad. A tied torsional rotation is enforced by an equation. The analysis scales distributed gravity and the external master-node resultant in the same linear perturbation step. Each job uses Abaqus/Standard 2025 subspace iteration with 16 requested eigenvalues, 44 vectors and at most 130 iterations.
+
+With `$root` and `$code` as above, point `$work` at the same directory used for the new MATLAB outputs. Run in PowerShell with Abaqus on the command path.
+
+```powershell
+Push-Location -LiteralPath $work
+try {
+    foreach ($entry in (Import-Csv -LiteralPath 'input_manifest.csv')) {
+        abaqus "job=$($entry.Job)" cpus=2 interactive
+    }
+    abaqus python "$code/compare_towers.py" --root "$root" --work "$work"
+} finally {
+    Pop-Location
+}
+```
+
+The script reads the final converged eigenvalues from the message file, compares them against the data file and pairs the lowest positive value in the returned spectrum with its ODB frame. The stability-function reference factor is the midpoint of the corresponding equilibrium bracket in `results/mechanics/common_restraint/common_factors.csv`. For the reference displacement vector, `reference_modes.m` evaluates the augmented stiffness matrix at the lower bracket endpoint multiplied by 1 − 10⁻⁸, scales it by its zero-load diagonal and takes its eigenvector nearest zero. The modal assurance criterion is the squared inner product of the two translation vectors divided by the product of their squared norms. Each vector stacks the three translations at all common nodes, with equal weight per node and no duplicate ends, spring coordinates or rotations.
+
+The input manifest identifies model settings and deck digests. The files `roots.csv`, `b33_modes.csv` and `reference_modes.csv` retain the signed eigenvalues and two sets of translations. In `factors.csv` a relative difference is 100 times the ratio of the Abaqus factor to the reference factor minus 100. In `contrasts.csv`, each change is relative to its starting value, the product error is 100 times [HL × LH/(LL × HH) − 1] and C23 is the natural logarithm of HH × LL/(HL × LH). The last column gives the Abaqus result minus the reference result in percentage points for changes and prediction errors and in dimensionless units for C23.
+
+The file `mixed_modes.csv` compares the two separately equilibrated mixed settings within each solver. It gives the critical factor change 100 × (LH/HL − 1) and the translation MAC between HL and LH. The columns of `factors.csv` instead compare the two solvers at one setting. Neither calculation fixes the axial forces when changing spring settings.
+
+## Modal interpolation and reduced subspaces
+
+Run MATLAB R2024b from the package root. Write the output to a new folder outside the package.
+
+```matlab
+root = pwd;
+addpath(fullfile(root,'extended','modal_study'));
+modal_study(fullfile(fileparts(root),'modal_output'));
+```
+
+The four cases use the section assignments selected for the main comparison, eight subsegments per member and load case 3 at 30 degrees. The signed subsegment forces are obtained from the LL equilibrium solution and held fixed throughout. The two rotational stiffnesses in MN m/rad are 2.5 + 22.5t and 25 - 22.5t. Thus t = 0, 0.5 and 1 denote LH, M and HL. All factors and errors in this folder use the cubic Hermite Ritz formulation. The reference at each setting is the lowest positive factor in the full constrained Ritz space.
+
+* `states.csv` gives the two lowest positive factors, their relative gap in percent and the distribution of the first mode's material bending energy. M2Pct and M3Pct use the local bending axes. DominantPct is the share of the leading physical member. SpringToBendingPct is spring energy divided by total material bending energy, multiplied by 100.
+* `member_energy.csv` resolves each state by member. BendingPct is the sum of the M2 and M3 contributions, both normalised by total material bending energy. SignedGeoPct uses the signed sum of geometric work over all members as the denominator.
+* `centerlines.csv` gives undeformed coordinates in metres and translational mode components sampled at 33 equally spaced stations from end I to end J of every physical member. Station is fractional length. Each mode is divided by its largest sampled translation magnitude over the tower. Multiply UX, UY and UZ by a common display amplitude in metres before adding them to the coordinates. The sign of the mode is arbitrary.
+* `path.csv` samples t in steps of 0.05. BoundPct is 100 times the ratio of the full Ritz factor to the linearly interpolated endpoint factors, minus 100. LHtrial and HLtrial are Rayleigh quotients of the respective endpoint modes. TwoModeFactor uses the span of those modes. ThreeModeFactor also includes the first mode at M. Both factors are obtained from the projected elastic and geometric matrices. Errors are 100 times the difference from the full factor divided by the full factor.
+* `summary.csv` compares the endpoints, M and the strongest bound. EndpointDifferencePct is 100(LH/HL - 1). MAC values use translational inner products integrated along members by four-point Gauss quadrature. MidFromHLerrorPct and MidFromLHerrorPct evaluate each endpoint mode at M. MaxGridTwoErrorPct covers all 21 points. The Test columns omit the two endpoints and M in both subspaces, leaving 18 common test points per tower. LargestResidual uses the norm of the first eigenpair residual divided by the sum of the norms of the two sides of the unscaled eigenproblem.
+
+For the strongest bound, let A and B be the HL and LH elastic matrices divided by their own lowest positive Ritz factors. Bisect the interval from 0 to 1 for 21 steps. If the first mode at the current interpolation point has a positive quadratic form under A - B, advance the left endpoint. Otherwise decrease the right endpoint. The sign is the sign of a supporting slope in the normalised interpolation weight. TL and TU give the final t bracket. OptimalT gives the best sampled t and OptimalLowerPct the associated lower estimate. For an independent upper estimate, orient the final two bracketing modes to have nonnegative mutual geometric work and find a convex combination with zero quadratic form under A - B. CommonUpperPct is the larger of its two normalised endpoint quotients, less unity and expressed in percent. These estimates are subject to numerical eigenvalue and rounding errors.
+
+## Member scales, force redistribution and work quotients
+
+For the stiffness comparison in Section 3.1 run the following from the archive root.
+
+```text
+python -B extended/stiffness_scale/brace_scale.py --output ../recheck/brace_scale.csv
+```
+
+This command joins the physical brace spans, the selected group sections and the catalogue on case, group and section. It computes EI divided by span in MN m/rad for each brace. The comparison with 2.5 and 25 uses open endpoints.
+
+For the work test in Section 5.3 and Table S23, run the following command on the supplied fields with Python 3.10 or later.
+
+```text
+python -B extended/work_projection/analyse.py extended/work_projection ../recheck/work
+```
+
+The two output tables are `screen.csv` and `layout.csv`. The analysis also uses the 72 intermediate points from `extended/modal_study/path.csv`. It restricts the equilibrium contrast table to 30 and 60 degrees at eight subdivisions, excluding the derived directional minimum. Each of 96 design and direction pairs contributes two steps from LL and two more leading to HH. The work tests cover the first two steps only. The two letter codes distinguish the stiffness of axis 2 followed by that of axis 3.
+
+To recalculate the inputs in MATLAB R2024b, use the commands below. Run the preceding Python command again with `../work_fields` as its first argument and a new output folder.
+
+```matlab
+root = pwd;
+addpath(fullfile(root,'extended','work_projection'));
+out = fullfile(fileparts(root),'work_fields');
+force_work(root,out);
+modal_work(root,out);
+refine_mode(root,out);
+```
+
+* `work.csv` uses the first LL Ritz mode. The increments in elastic energy and geometric work use their respective LL values on this mode as denominators. UpperChangePct is the change of the quotient relative to RitzLL. For comparison against the stability functions the analysis first recovers the absolute quotient.
+* `readapted.csv` uses the first mode for HL or LH at LL forces. FixedGainPct is the relative gain of the fixed-force Ritz factor over RitzLL. GeometricPct is the change in geometric work on that mode divided by its initial geometric work, in percent. UpperFactor is RitzFixed divided by (1 + GeometricPct/100). MAC uses the integrated translations of the LL and fixed-force modes.
+* Both quotients are compared with the LL lower bracket endpoint in `results/mechanics/common_restraint/common_factors.csv`. A value of one in LLModeBelow or FixedModeBelow establishes a decrease by that trial field. Zero leaves the sign unresolved. Decrease uses the independently calculated equilibrium factors. The excess column is relative to the target equilibrium factor.
+* `members.csv` and `readapted_members.csv` resolve these contributions in the four towers of Tables S22–S24. Classes 1, 2 and 3 denote legs, braces and crossbars. Axial force in kN is positive in compression. MeanDeltaP_kN is the change averaged over the member. WorkPct uses the individual subsegment forces and the integrals of squared transverse slopes. Its denominator is total signed geometric work on that field at LL forces. BendingPct refers to all material bending energy in the tower.
+* `refined.csv` retains the original eight-subsegment force distributions at both LL and HL in the six-panel V04 X3 case at 60 degrees. It varies the number of cubic Hermite subsegments per span. Each new subsegment carries the two parent values in the two respective work integrals. The additional calculations use the same force distributions as the original eight-subsegment test.
+
+## Figure 7
+
+The editable source is `Figure_Source_Code/PowerPoint/Figure_7.pptx`. To reconstruct the slide, PDF and EMF, create a new output folder and run the command below with Microsoft PowerPoint for Windows and Python with pywin32. The PowerPoint output filename must be unused.
+
+```text
+python -B extended/work_projection/figure7.py extended/modal_study ../recheck/Figure_7.pptx
+```
+
+The three views use a common orthographic projection of the member centrelines in `centerlines.csv` with a display amplitude of 7 m. The orange member has the greatest fraction of material bending energy in `states.csv`. Panel (d) uses the same table. Panel (e) includes all 21 points of `path.csv`, including the three basis settings. The error summaries in Table S24 exclude these three settings.

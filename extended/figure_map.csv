@@ -5,6 +5,7 @@ ArticleFigure,SourceIndex,Asset,SourceInDataArchive,PowerPointPanel,VectorAdjust
 4,4,F21,Figure_Source_Code/figures/F21_restraint_map/F21_restraint_map,,
 5,5,F22,Figure_Source_Code/figures/F22_common_restraint/F22_common_restraint,,
 6,,Response,extended/response_plot.py,,
+7,,ModalFields,extended/work_projection/figure7.py,Figure_Source_Code/PowerPoint/Figure_7.pptx,
 S1,S1,F04,Figure_Source_Code/figures/F04_new_domain_bounds/F04_new_domain_bounds,,
 S2,S2,F02,Figure_Source_Code/figures/F02_geometry_coverage/F02_geometry_coverage,Figure_Source_Code/PowerPoint/Figure_S2a.pptx,extended/refine_supplementary.py
 S3,S3,F12,Figure_Source_Code/figures/F12_search_and_qualification/F12_search_and_qualification,,
