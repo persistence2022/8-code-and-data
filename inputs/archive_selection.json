@@ -1,0 +1,8 @@
+{
+ "Meaning": "Explicit selection of retained scientific evidence. These records are read as archived inputs and not as current solver caches.",
+ "MassDirectory": "results/mass/formal_ac2f878b408768f2",
+ "MassContext": "ac2f878b408768f24f7913af3c95636d066abb8298192919d739b37d524887ec",
+ "BiaxialDirectory": "results/mechanics/biaxial/formal_f8a8b287a85ab3e6",
+ "PhysicalSpringsDirectory": "results/mechanics/formal_e0e0694a52efff74",
+ "RefinementContext": "8dece10f635113f1b41d0f6d7d0efc3c63f95890ea60836fc9df5203968e09b4"
+}

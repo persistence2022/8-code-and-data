@@ -1,0 +1,254 @@
+[
+  {
+    "Old": "Panel count, N",
+    "New": "Panel count, {\\itN}"
+  },
+  {
+    "Old": "N",
+    "New": "{\\itN}"
+  },
+  {
+    "Old": "C006: D_b = 24 m, \\eta = 0.5, N = 6",
+    "New": "C006: {\\itD}_{b} = 24 m, {\\it\\eta} = 0.5, {\\itN} = 6"
+  },
+  {
+    "Old": "Base circumdiameter, D_b (m)",
+    "New": "Base circumdiameter, {\\itD}_{b} (m)"
+  },
+  {
+    "Old": "Taper ratio, \\eta",
+    "New": "Taper ratio, {\\it\\eta}"
+  },
+  {
+    "Old": "Acceptance parameter, u_g",
+    "New": "Acceptance parameter, {\\itu}_{g}"
+  },
+  {
+    "Old": "u_g = 0.8046027",
+    "New": "{\\itu}_{g} = 0.8046027"
+  },
+  {
+    "Old": "u_g = 0.8",
+    "New": "{\\itu}_{g} = 0.8"
+  },
+  {
+    "Old": "u_g = 1.0",
+    "New": "{\\itu}_{g} = 1.0"
+  },
+  {
+    "Old": "Physical M2 spring, k_2 (kN m/rad), with k_3 = \\infty",
+    "New": "Physical M2 spring, {\\itk}_{2} (kN m/rad), with {\\itk}_{3} = \\infty"
+  },
+  {
+    "Old": "Physical k_3 (kN m/rad), sampled states",
+    "New": "Physical {\\itk}_{3} (kN m/rad), sampled states"
+  },
+  {
+    "Old": "Normalized restraint, \\kappa (sampled states)",
+    "New": "Normalized restraint, {\\it\\kappa} (sampled states)"
+  },
+  {
+    "Old": "k_2 (kN m/rad)",
+    "New": "{\\itk}_{2} (kN m/rad)"
+  },
+  {
+    "Old": "k_3 (kN m/rad)",
+    "New": "{\\itk}_{3} (kN m/rad)"
+  },
+  {
+    "Old": "k_3 (kN m/rad), with k_2 = \\infty",
+    "New": "{\\itk}_{3} (kN m/rad), with {\\itk}_{2} = \\infty"
+  },
+  {
+    "Old": "k_2 = 2500",
+    "New": "{\\itk}_{2} = 2500"
+  },
+  {
+    "Old": "k_2 = \\infty",
+    "New": "{\\itk}_{2} = \\infty"
+  },
+  {
+    "Old": "Axial field at K_0",
+    "New": "Axial field at {\\itK}_{0}"
+  },
+  {
+    "Old": "Restraint at P_0",
+    "New": "Restraint at {\\itP}_{0}"
+  },
+  {
+    "Old": "K_0, P_0",
+    "New": "{\\itK}_{0}, {\\itP}_{0}"
+  },
+  {
+    "Old": "K_0, P_{\\infty}",
+    "New": "{\\itK}_{0}, {\\itP}_{\\infty}"
+  },
+  {
+    "Old": "K_{\\infty}, P_0",
+    "New": "{\\itK}_{\\infty}, {\\itP}_{0}"
+  },
+  {
+    "Old": "K_{\\infty}, P_{\\infty}",
+    "New": "{\\itK}_{\\infty}, {\\itP}_{\\infty}"
+  },
+  {
+    "Old": "X3 frozen P_0",
+    "New": "X3 frozen {\\itP}_{0}"
+  },
+  {
+    "Old": "\\Lambda frozen P_0",
+    "New": "\\Lambda frozen {\\itP}_{0}"
+  },
+  {
+    "Old": "L_{\\Lambda}",
+    "New": "{\\itL}_{\\Lambda}"
+  },
+  {
+    "Old": "Archived U_{X3}",
+    "New": "Archived {\\itU}_{X3}"
+  },
+  {
+    "Old": "\\Delta L_{\\Lambda} = -8.08127 t",
+    "New": "{\\it\\Delta L}_{\\Lambda} = -8.08127 t"
+  },
+  {
+    "Old": "Before event:  D = 1175, t = 24 mm",
+    "New": "Before event:  {\\itD} = 1175, {\\itt} = 24 mm"
+  },
+  {
+    "Old": "After event:    D = 1150, t = 23 mm",
+    "New": "After event:    {\\itD} = 1150, {\\itt} = 23 mm"
+  },
+  {
+    "Old": "Mass (t): necessary L to qualified U",
+    "New": "Mass (t): necessary {\\itL} to qualified {\\itU}"
+  },
+  {
+    "Old": "L_{\\Lambda} / U_{\\Lambda}",
+    "New": "{\\itL}_{\\Lambda} / {\\itU}_{\\Lambda}"
+  },
+  {
+    "Old": "U_{X3} / U_{\\Lambda}",
+    "New": "{\\itU}_{X3} / {\\itU}_{\\Lambda}"
+  },
+  {
+    "Old": "\\Delta_U \\leq -1%",
+    "New": "{\\it\\Delta}_{U} \\leq -1%"
+  },
+  {
+    "Old": "U_{X3} \\leq q L_{\\Lambda}",
+    "New": "{\\itU}_{X3} \\leq {\\itqL}_{\\Lambda}"
+  },
+  {
+    "Old": "L_{\\Lambda} \\geq U_{X3} / q",
+    "New": "{\\itL}_{\\Lambda} \\geq {\\itU}_{X3} / {\\itq}"
+  },
+  {
+    "Old": "Critical factor, \\alpha",
+    "New": "Critical factor, {\\it\\alpha}"
+  },
+  {
+    "Old": "Positive eigenvalue, \\lambda",
+    "New": "Positive eigenvalue, {\\it\\lambda}"
+  },
+  {
+    "Old": "\\alpha_{X3} / \\alpha_{\\Lambda}",
+    "New": "{\\it\\alpha}_{X3} / {\\it\\alpha}_{\\Lambda}"
+  },
+  {
+    "Old": "100 d ln\\lambda / d ln k_2",
+    "New": "100 d ln {\\it\\lambda} / d ln {\\itk}_{2}"
+  },
+  {
+    "Old": "Matched L^2 MAC",
+    "New": "Matched {\\itL}^{2} MAC"
+  },
+  {
+    "Old": "L^2 MAC of adjacent first modes",
+    "New": "{\\itL}^{2} MAC of adjacent first modes"
+  },
+  {
+    "Old": "Increase in Miner damage, \\DeltaD",
+    "New": "Increase in Miner damage, {\\it\\Delta D}"
+  },
+  {
+    "Old": "\\DeltaD",
+    "New": "{\\it\\Delta D}"
+  },
+  {
+    "Old": "Station fraction, x/L",
+    "New": "Station fraction, {\\itx}/{\\itL}"
+  },
+  {
+    "Old": "2  Compiled bin gives candidate q",
+    "New": "2  Compiled bin gives candidate {\\itq}"
+  },
+  {
+    "Old": "3  Enforce u_q x < k \\leq u_{q+1} x",
+    "New": "3  Enforce {\\itu}_{\\itq}{\\itx} < {\\itk} \\leq {\\itu}_{{\\itq}+1}{\\itx}"
+  },
+  {
+    "Old": "Max scaled sector error: 3.765 x 10^{-13}",
+    "New": "Max scaled sector error: 3.765 \\times 10^{-13}"
+  },
+  {
+    "Old": "Search: 96 starts x 32 calls = 3072",
+    "New": "Search: 96 starts \\times 32 calls = 3072"
+  },
+  {
+    "Old": "Scenario record (48 designs x 3)",
+    "New": "Scenario record (48 designs \\times 3)"
+  },
+  {
+    "Old": "k_2: 250 blue / 2500 green / 25000 orange.",
+    "New": "{\\itk}_{2}: 250 blue / 2500 green / 25000 orange."
+  },
+  {
+    "Old": "1.65x",
+    "New": "1.65\\times"
+  },
+  {
+    "Old": "1.68x",
+    "New": "1.68\\times"
+  },
+  {
+    "Old": "n=1",
+    "New": "{\\itn}=1"
+  },
+  {
+    "Old": "n=6",
+    "New": "{\\itn}=6"
+  },
+  {
+    "Old": "n=7",
+    "New": "{\\itn}=7"
+  },
+  {
+    "Old": "A:k_2",
+    "New": "A:{\\itk}_{2}"
+  },
+  {
+    "Old": "A:k_3",
+    "New": "A:{\\itk}_{3}"
+  },
+  {
+    "Old": "B:k_2",
+    "New": "B:{\\itk}_{2}"
+  },
+  {
+    "Old": "B:k_3",
+    "New": "B:{\\itk}_{3}"
+  },
+  {
+    "Old": "\\Lambda: \\theta_{face} = 64.60掳",
+    "New": "\\Lambda: {\\it\\theta}_{face} = 64.60掳"
+  },
+  {
+    "Old": "X3:  \\theta_{face} = 48.08掳",
+    "New": "X3:  {\\it\\theta}_{face} = 48.08掳"
+  },
+  {
+    "Old": "A1 matched N",
+    "New": "A1 matched {\\itN}"
+  }
+]

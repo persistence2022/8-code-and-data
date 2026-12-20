@@ -1,0 +1,2 @@
+LoadCase_0All,Left_deg,Right_deg,Level,Pass,MinimumScaledCholeskyDiagonal,Failure,MaximumCompression_N
+0,0,360,0,1,0.0299519332849546,,13047026.5361575

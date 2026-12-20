@@ -1,0 +1,6 @@
+{
+ "Source": "Qualified section and geometry calculations from the 40 paired families.",
+ "IndependentUnit": "Geometry family",
+ "Input": "data/baseline/results/confirmatory_initial/case_comparison.csv",
+ "OriginalObservations": false
+}

@@ -1,0 +1,11 @@
+Comparison,Stage,Units,SmallLighterX3,MidLighterX3,SmallOnePercent,MidOnePercent,RankChange,ThresholdChange
+A1,8,24,7,0,7,0,7,7
+A1,16,24,9,3,9,3,6,6
+A1,24,24,9,3,9,3,6,6
+A1,32,24,10,1,9,1,9,8
+A1,Qualified,24,10,1,9,1,9,8
+A2,8,8,1,0,1,0,1,1
+A2,16,8,1,0,1,0,1,1
+A2,24,8,1,1,1,0,0,1
+A2,32,8,1,1,1,0,0,1
+A2,Qualified,8,1,1,1,0,0,1

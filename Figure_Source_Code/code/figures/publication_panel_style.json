@@ -1,0 +1,876 @@
+[
+  {
+    "FigureID": "F02",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          135,
+          0
+        ],
+        "SourceTitle": "a  Actual paired geometry",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          89,
+          135,
+          0
+        ],
+        "SourceTitle": "b  Original angular coverage",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          89,
+          66,
+          0
+        ],
+        "SourceTitle": "c  Certificate coverage by panel count",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "40 paired geometries. The shaded band follows prior guidance on brace angles.",
+      "X3 reference band: 7 families, 0 certificates.",
+      "The same outer shape and N give unequal brace angles."
+    ],
+    "BottomCrop_mm": 6
+  },
+  {
+    "FigureID": "F03",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          146,
+          0
+        ],
+        "SourceTitle": "a  Certificate transitions caused by catalogue choices",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          3,
+          76,
+          0
+        ],
+        "SourceTitle": "b  C002: a discrete transition in the lower bound",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          99,
+          76,
+          0
+        ],
+        "SourceTitle": "c  Catalogue switch at the first loss",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "Contrast: 200(U_{X3} - L_{\\Lambda})/(U_{X3} + L_{\\Lambda}). The witness retains its stated qualification.",
+      "Catalogue event locations follow the encoded acceptance predicates.",
+      "The necessary bound switches with X3 fixed.",
+      "The certificate is lost and ordering is unresolved.",
+      "Fixed X3 witness with a varied relaxation of the necessary rule."
+    ],
+    "BottomCrop_mm": 7
+  },
+  {
+    "FigureID": "F04",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          183,
+          0
+        ],
+        "SourceTitle": "a  Eight blocks of outer geometry",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          93,
+          183,
+          0
+        ],
+        "SourceTitle": "b  Integer panels and attained angles",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          121,
+          0
+        ],
+        "SourceTitle": "c  Three admissible N values per block: necessary mass lower bounds",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "Necessary mass lower bounds for development and evaluation blocks of outer geometry.",
+      "Lines connect choices and diamonds mark min_N L for each topology and block."
+    ],
+    "BottomCrop_mm": 9
+  },
+  {
+    "FigureID": "F05",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          167,
+          0
+        ],
+        "SourceTitle": "a  Matched dimensional M2 restraint: equilibrium versus frozen axial field",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          3,
+          99,
+          0
+        ],
+        "SourceTitle": "b  Directional response with own axial fields",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          98,
+          99,
+          0
+        ],
+        "SourceTitle": "c  Targeted angular refinement",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "C005 fixed sections under LC3 across the stated spring scenarios and sampled directions.",
+      "A: (2500, \\infty) and B: (\\infty, 2500) for (k_2, k_3)."
+    ],
+    "BottomCrop_mm": 24
+  },
+  {
+    "FigureID": "F06",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          154,
+          0
+        ],
+        "SourceTitle": "a  Crossed endpoints isolate two model interventions",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          3,
+          91,
+          0
+        ],
+        "SourceTitle": "b  Direction changes the comparison",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          95,
+          91,
+          0
+        ],
+        "SourceTitle": "c  Endpoint intervention effects",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "K: elastic connection operator. P: frozen axial field. The original M2 release set is retained.",
+      "Sections and masses are fixed. Lines connect sampled stability factors.",
+      "Common \\kappa gives springs that vary by member. Crossed fields provide auxiliary operator controls.",
+      "C005 intervention under LC3 at 0 and 30 degrees.",
+      "Shaded rows: equilibrium endpoints. White rows: crossed diagnostic operators.",
+      "Elastic stability factor for C005 with fixed sections and the original M2 release convention."
+    ],
+    "BottomCrop_mm": 15
+  },
+  {
+    "FigureID": "F07",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          169,
+          0
+        ],
+        "SourceTitle": "a  M3 restraint changes the sampled ordering",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          94,
+          169,
+          0
+        ],
+        "SourceTitle": "b  Material bending energy by member class",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          86,
+          0
+        ],
+        "SourceTitle": "c  Dominant physical member and its local M2 fraction at fixed directions",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "C005 fixed sections under LC3. Selected modes near the threshold use the labelled directions.",
+      "Panel c columns: physical k_2 (kN m/rad), k_3 = \\infty. Fractions use material bending energy.",
+      "Cell: member ID / local M2 energy share"
+    ],
+    "BottomCrop_mm": 14
+  },
+  {
+    "FigureID": "F08",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          173,
+          0
+        ],
+        "SourceTitle": "a  Analytical beams with relative springs",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          94,
+          173,
+          0
+        ],
+        "SourceTitle": "b  Independent Abaqus tower checks",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          88,
+          0
+        ],
+        "SourceTitle": "c  Harmonic force reconstruction",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          94,
+          88,
+          0
+        ],
+        "SourceTitle": "d  Complementary implementation checks",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "Analytical solutions, independent solvers and arithmetic checks verify the stated elastic model.",
+      "Five directions across 16 load rows representing 14 distinct vectors.",
+      "A: 2500 / \\infty and B: \\infty / 2500 for C005.",
+      "Both limits: 10^{-3}. k_2 / k_3 in kN m/rad."
+    ],
+    "BottomCrop_mm": 12
+  },
+  {
+    "FigureID": "F09",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          146,
+          0
+        ],
+        "SourceTitle": "a  Harmonic end compression",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          94,
+          146,
+          0
+        ],
+        "SourceTitle": "b  Sector bounds over all load rows",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          76,
+          0
+        ],
+        "SourceTitle": "c  Comparison factor over continuous directions",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          94,
+          76,
+          0
+        ],
+        "SourceTitle": "d  Computational cost of the comparison",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "For fixed development designs, the compression box covers all 16 load rows and all directions.",
+      "D01 N06 X3, numerical segment 225 under load row 3."
+    ],
+    "BottomCrop_mm": 9
+  },
+  {
+    "FigureID": "F10",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          196,
+          0
+        ],
+        "SourceTitle": "a  Mass intervals for common designs",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          105,
+          196,
+          0
+        ],
+        "SourceTitle": "b  Bounds on symmetric contrast",
+        "PanelLabel": "(b)"
+      }
+    ],
+    "DropTexts": [
+      "Rows: block / fixed N. Dashed horizontal line separates development and evaluation (four outer blocks each).",
+      "Development: 0 supported, 0 refuted and 12 unresolved. Evaluation: 0, 0 and 12.",
+      "Criterion: \\Delta \\leq -1%"
+    ],
+    "BottomCrop_mm": 10
+  },
+  {
+    "FigureID": "F11",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          192,
+          0
+        ],
+        "SourceTitle": "a  Discrete N choices: necessary bounds and qualified common witnesses",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          3,
+          65,
+          0
+        ],
+        "SourceTitle": "b  A2: interval after each topology selects N from the same finite set",
+        "PanelLabel": "(b)"
+      }
+    ],
+    "DropTexts": [
+      "Dashed: -1% criterion. A2 combines min_N L and min_N U. Diamonds mark the best qualified witnesses.",
+      "Solid: U, dotted: L, diamond: min_N U"
+    ],
+    "BottomCrop_mm": 10
+  },
+  {
+    "FigureID": "F12",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          177,
+          0
+        ],
+        "SourceTitle": "a  Two starts at the same search budget",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          96,
+          177,
+          0
+        ],
+        "SourceTitle": "b  The sole repaired start",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          96,
+          0
+        ],
+        "SourceTitle": "c  Recorded elapsed time per case",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          96,
+          96,
+          0
+        ],
+        "SourceTitle": "d  Qualification accounting",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "The 0.5 degree grid tests other acceptance criteria while the continuous box qualifies elastic stability.",
+      "Search and qualification run with four concurrent workers.",
+      "Filled: D blocks. Open: V blocks."
+    ],
+    "BottomCrop_mm": 20
+  },
+  {
+    "FigureID": "F13",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          128,
+          0
+        ],
+        "SourceTitle": "a  Geometry of the mass ordering decision",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          100,
+          128,
+          0
+        ],
+        "SourceTitle": "b  Required change to the X3 upper bound",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          34,
+          0
+        ],
+        "SourceTitle": "c  Two complementary routes to the same threshold",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "q = 1.99 / 2.01. Horizontal line: certificate ceiling when only L_{\\Lambda} increases.",
+      "Strengthen the Lambda necessary bound",
+      "Recompute qualification for the new section vector.",
+      "Improve the X3 feasible witness"
+    ],
+    "BottomCrop_mm": 4
+  },
+  {
+    "FigureID": "F14",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          152,
+          0
+        ],
+        "SourceTitle": "a  Which partition resolves positive energy?",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          101,
+          152,
+          0
+        ],
+        "SourceTitle": "b  Angular subdivision at \\alpha = 3.0274",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          68,
+          0
+        ],
+        "SourceTitle": "c  Work at the largest tested multiplier",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          101,
+          68,
+          0
+        ],
+        "SourceTitle": "d  Executed qualification cost",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "n = 4 subsegments. X3 and \\Lambda denote distinct fixed designs. All 16 recorded load rows are checked.",
+      "Six source rows require sectors of 90 degrees.",
+      "X3 with k_2 = k_3 = 2500 kN m/rad",
+      "Cell values: operator trials. Pale cells were not tested."
+    ],
+    "BottomCrop_mm": 10
+  },
+  {
+    "FigureID": "F15",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          154,
+          0
+        ],
+        "SourceTitle": "a  Modes of comparison fields for the same X3 design",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          3,
+          56,
+          0
+        ],
+        "SourceTitle": "b  Spatial concentration of material bending energy",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          99,
+          56,
+          0
+        ],
+        "SourceTitle": "c  Bending polarization",
+        "PanelLabel": "(c)"
+      }
+    ],
+    "DropTexts": [
+      "Solid: X3. Dashed: \\Lambda. Gray, green and purple identify the three restraint scenarios.",
+      "Gray: original geometry. Coloured modes are scaled to 3 m. Darker lines carry greater material bending energy.",
+      "Box factor 5.0230 with top 5 energy 28.2%",
+      "Box factor 2.0183 with top 5 energy 59.7%",
+      "Box factor 3.7866 with top 5 energy 100.0%"
+    ],
+    "BottomCrop_mm": 5
+  },
+  {
+    "FigureID": "F16",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          159,
+          0
+        ],
+        "SourceTitle": "a  X3: two independent restraints",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          92,
+          159,
+          0
+        ],
+        "SourceTitle": "b  \\Lambda: two independent restraints",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          76,
+          0
+        ],
+        "SourceTitle": "c  Relative factor at 30 degrees",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          92,
+          76,
+          0
+        ],
+        "SourceTitle": "d  Relative factor at 60 degrees",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "Cells: \\lambda_{X3}/\\lambda_{\\Lambda}. Blue < 1. Orange and black frames > 1. Each topology has fixed sections.",
+      "LC3 at 30 degrees. Markers give exact beam column evaluations and facets connect sampled states."
+    ],
+    "BottomCrop_mm": 4
+  },
+  {
+    "FigureID": "F17",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          184,
+          0
+        ],
+        "SourceTitle": "a  X3, 30 degrees",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          92,
+          184,
+          0
+        ],
+        "SourceTitle": "b  \\Lambda, 30 degrees",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          123,
+          0
+        ],
+        "SourceTitle": "c  X3, 60 degrees",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          92,
+          123,
+          0
+        ],
+        "SourceTitle": "d  \\Lambda, 60 degrees",
+        "PanelLabel": "(d)"
+      },
+      {
+        "Letter": "e",
+        "Position": [
+          3,
+          59,
+          0
+        ],
+        "SourceTitle": "e  First mode identity across adjacent states",
+        "PanelLabel": "(e)"
+      },
+      {
+        "Letter": "f",
+        "Position": [
+          92,
+          59,
+          0
+        ],
+        "SourceTitle": "f  Polarization of the critical mode",
+        "PanelLabel": "(f)"
+      }
+    ],
+    "DropTexts": [
+      "C005 fixed sections with P_0 and k_2 = 2500 kN m/rad fixed. A common displacement L^2 metric is used.",
+      "e and f: X3 blue / \\Lambda orange. Filled or solid: 30 degrees. Open or dashed: 60 degrees.",
+      "a to d horizontal axes: k_3 (kN m/rad). Colours show discrete labels and circles mark the first eigenvalue."
+    ],
+    "BottomCrop_mm": 6
+  },
+  {
+    "FigureID": "F18",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          155,
+          0
+        ],
+        "SourceTitle": "a  Gap to the upper envelope from two slices",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          94,
+          155,
+          0
+        ],
+        "SourceTitle": "b  Material energy and direct restraint",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          75,
+          0
+        ],
+        "SourceTitle": "c  Axial redistribution reverses weak trends",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          94,
+          75,
+          0
+        ],
+        "SourceTitle": "d  Response in two further geometries",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "The spring matrix is diagonal. Interaction arises through the structural response and critical modes.",
+      "a and b: C005 at 30/60 degrees. c: \\Lambda at 30 degrees. d: fixed designs with N = 5 under LC3 at 30 degrees."
+    ],
+    "BottomCrop_mm": 5
+  },
+  {
+    "FigureID": "F19",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          144,
+          0
+        ],
+        "SourceTitle": "a  Measured inclusive profile",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          96,
+          144,
+          0
+        ],
+        "SourceTitle": "b  Fresh paired envelope timings",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          74,
+          0
+        ],
+        "SourceTitle": "c  Exact replacement using knee partitions",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          96,
+          74,
+          0
+        ],
+        "SourceTitle": "d  Numerical agreement and scope",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "Elapsed times cover complete envelope evaluation for selected fixed designs.",
+      "12 paired states evaluated in 24 fresh envelopes.",
+      "Nested times include cold input reading."
+    ],
+    "BottomCrop_mm": 8
+  },
+  {
+    "FigureID": "F20",
+    "Panels": [
+      {
+        "Letter": "a",
+        "Position": [
+          3,
+          144,
+          0
+        ],
+        "SourceTitle": "a  Nested sampling of material points",
+        "PanelLabel": "(a)"
+      },
+      {
+        "Letter": "b",
+        "Position": [
+          96,
+          144,
+          0
+        ],
+        "SourceTitle": "b  Global changes across 144 states",
+        "PanelLabel": "(b)"
+      },
+      {
+        "Letter": "c",
+        "Position": [
+          3,
+          74,
+          0
+        ],
+        "SourceTitle": "c  Noncontrolling member changes",
+        "PanelLabel": "(c)"
+      },
+      {
+        "Letter": "d",
+        "Position": [
+          96,
+          74,
+          0
+        ],
+        "SourceTitle": "d  Fibre shifts at largest increases",
+        "PanelLabel": "(d)"
+      }
+    ],
+    "DropTexts": [
+      "Panels c and d: D01 N06. O: (0, \\infty), F: (2500, 2500) kN m/rad. Fixed 0.5 deg load grid.",
+      "Changes occur at end I. Global controls stay fixed.",
+      "10 changed and 144/144 envelopes accepted.",
+      "24 x 5 baseline + added sites = 48 x 9"
+    ],
+    "BottomCrop_mm": 9
+  }
+]

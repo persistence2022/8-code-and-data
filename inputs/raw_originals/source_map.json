@@ -1,0 +1,75 @@
+{
+ "Contents": "Input tables and gravity designs with portable path metadata. The Source and ModelInput columns identify the same numerical inputs.",
+ "Records": [
+  {
+   "Source": "inputs/raw_originals/workbooks/Markov_matrices.xlsx",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/vendor/reference_engine/vendor/LatticeTowerMechanics/data/Markov_matrices.xlsx",
+   "SHA256": "a213bbd4db711e9ef3e96e76f75c72e0fd4ddce23494c382f750d64aa807231a"
+  },
+  {
+   "Source": "inputs/raw_originals/workbooks/Tubular.xlsx",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/vendor/reference_engine/vendor/LatticeTowerMechanics/data/Tubular.xlsx",
+   "SHA256": "632851cc8327fc5f36185a07391c6ba51b32268ba4d4af1c9bb30480f9172eb7"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C001_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C001_T1.mat",
+   "SHA256": "6281e0993030c7272446e7301b79b637000a829afadfba8e2c2f4546020d86dc"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C001_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C001_T4.mat",
+   "SHA256": "7e0f8ac381002dc6d51cd91687354a11b48ea8351fded678c3246b13c0cb83d4"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C002_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C002_T1.mat",
+   "SHA256": "a5fb83f7147b0fbdad410973f2ab35da08688036ced2d582a3389ba0293e6789"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C002_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C002_T4.mat",
+   "SHA256": "caa749181ac8353f732980387c7b7dec9b0d1280a4e012da3f26b24e541ad37e"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C005_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C005_T1.mat",
+   "SHA256": "61bca461873ca715b1a98c9d0bfa6d93d9f320171a22757dabdb72a199c50bda"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C005_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C005_T4.mat",
+   "SHA256": "fa6cfbb53d814bbffeae224059c22b0a153bfbe46735034ce51b576d0a7baf01"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C023_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C023_T1.mat",
+   "SHA256": "1055c1efdeca9d3f2a88d6ee4c7011ae379b1417b298a05dd719ef7088313eb1"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C023_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C023_T4.mat",
+   "SHA256": "a76688c438aa25f9830b2b338916c78c2b1f01e3bcc207bcdf02b733391d634f"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C025_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C025_T1.mat",
+   "SHA256": "ab86f9a460b17f89e35ee26d1db72bf2e601277ffcc515d3bf4dd2bb3d2f2315"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C025_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C025_T4.mat",
+   "SHA256": "daa52e8260b63ff0a681c426a0590c12785ad5e73c081999b7122793a9af6dd7"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C032_T1.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C032_T1.mat",
+   "SHA256": "0d7b76dc3ab42bba12a064aad0ae508596545ff6fda4775a61ab9c12ba278126"
+  },
+  {
+   "Source": "inputs/raw_originals/gravity_designs/C032_T4.mat",
+   "ModelInput": "vendor/Code_and_Data/research/engine/analysis/data/gravity_designs_initial/C032_T4.mat",
+   "SHA256": "e29d3832c3a1b2524e0cace970ebb6c14f9d77c158ce66a957c6ac7034696d78"
+  }
+ ]
+}

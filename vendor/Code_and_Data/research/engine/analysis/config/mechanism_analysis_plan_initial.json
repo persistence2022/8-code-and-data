@@ -1,0 +1,76 @@
+{
+ "Schema": "bound-and-gravity-comparisons",
+ "M1": {
+  "Cases": 80,
+  "Topologies": [
+   1,
+   4
+  ],
+  "Scope": "Algebraic constraint-set relaxation for all 40 existing confirmation families.",
+  "Components": [
+   "Independent-member continuous slenderness floor",
+   "Grouping increment under continuous CHS relaxation",
+   "Catalogue increment at the same grouping",
+   "Observed feasible upper mass minus raw catalogue floor"
+  ],
+  "Checks": {
+   "MassRelativeClosureTolerance": 1e-10,
+   "CatalogueBaselineRelativeTolerance": 1e-10,
+   "NonnegativeComponentRelativeTolerance": 1e-10,
+   "GroupingNegligibleRelativeTolerance": 1e-08
+  }
+ },
+ "M2": {
+  "SelectionRule": "Smallest FamilyID within each Edge in {4,6} and Nseg in {1,2,5}, chosen from registered geometry inputs",
+  "FamilyIDs": [
+   "C001",
+   "C002",
+   "C005",
+   "C032",
+   "C025",
+   "C023"
+  ],
+  "Topologies": [
+   1,
+   4
+  ],
+  "ExpectedCases": 12,
+  "GravityStates": [
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "ExpectedEnvelopes": 48,
+  "AngleStepDeg": 1,
+  "AnglePhaseDeg": 0,
+  "LoadCases": 16,
+  "Sections": "Keep the selected section vector unchanged in each gravity calculation.",
+  "PrimaryOutputs": [
+   "MaximumStrength",
+   "MaximumStability",
+   "MaximumSlenderness",
+   "MaximumFatigueDamage",
+   "TopHorizontalDisplacement_mm",
+   "MaxConstraintRatio",
+   "Governing member and load information",
+   "Equilibrium residual",
+   "Mass_kg"
+  ],
+  "NegativeControl": "PermanentMeanModel=none predicts identical fixed-section fatigue under gravity component scaling. Test all states, tolerance 1e-10 relative.",
+  "BaselineCheck": "Compare the metrics at unit gravity scales with the supplied reference design.",
+  "Interpretation": "Counterfactual component loads at fixed sections, with nonlinear response statistics derived from the linear structural model."
+ }
+}

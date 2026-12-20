@@ -1,0 +1,5 @@
+Model,PlannedPairs,PlannedFamilies,QualifiedTargetPairs,CommonScoredPairs,ScoredFamilies,FullyScoredFamilies,PredictionAvailablePairs,PrimaryFamilyMAE,FamilySignAccuracyIncludingAbstention,SignEligiblePairs,NearZeroPredictionAbstentions,OutsidePhysicalRangePairs,MAEDifferenceFromGeometry
+geometry,40,40,40,40,40,40,40,0.288753117890136,0.578947368421053,38,0,0,0
+lowerbound,40,40,40,40,40,40,40,0.183019093240296,0.736842105263158,38,0,0,-0.10573402464984
+geometry_lowerbound,40,40,40,40,40,40,40,0.273653084118385,0.631578947368421,38,2,0,-0.0151000337717513
+geometry_lowerbound_gravity_stability,40,40,40,40,40,40,40,0.179352949834909,0.736842105263158,38,1,0,-0.109400168055227

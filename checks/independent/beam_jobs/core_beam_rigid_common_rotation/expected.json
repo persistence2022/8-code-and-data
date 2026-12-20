@@ -1,0 +1,21 @@
+{
+  "job": "core_beam_rigid_common_rotation",
+  "k2_kNm_per_rad": 2500,
+  "k3_kNm_per_rad": 25000,
+  "E_MPa": 206000.0,
+  "I_mm4": 3029067138.1889963,
+  "L_mm": 10000.0,
+  "P_N": 10000.0,
+  "rigid_rotation_check": true,
+  "input_sha256": "7633cbf5ddd75ac080998eba50f35d4d3f9d92732983201c1290035a3e0596d7",
+  "expected_mid_U_mm": [
+    0,
+    0.05,
+    -0.1
+  ],
+  "expected_all_rotations_rad": [
+    0,
+    2e-05,
+    1e-05
+  ]
+}

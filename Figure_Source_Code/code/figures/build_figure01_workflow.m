@@ -1,0 +1,4 @@
+function build_figure01_workflow
+
+build_workflow_diagram;
+end

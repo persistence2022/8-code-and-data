@@ -1,0 +1,3 @@
+FamilyID,Nseg,OriginalLowPanelDomain,Criterion,Status,EventID,EventParameter,BeforeContrastLower_percent,BeforeContrastUpper_percent,AfterContrastLower_percent,AfterContrastUpper_percent,ChangedGroups,GroupIDs,ArchivedX3UpperGuarded_kg,CoordinateMeaning
+C002,2,1,strict_direction,boundary_event,C002_T4_E0002,0.804602736140482,-1.25042444516985,-1.25042444516985,0.659780011799364,0.659780011799364,1,1,421799.830121067,double-precision-event-enumeration;not-an-exact-arithmetic-enclosure
+C002,2,1,one_percent,boundary_event,C002_T4_E0002,0.804602736140482,-1.25042444516985,-1.25042444516985,0.659780011799364,0.659780011799364,1,1,421799.830121067,double-precision-event-enumeration;not-an-exact-arithmetic-enclosure

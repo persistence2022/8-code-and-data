@@ -1,0 +1,50 @@
+{
+ "Schema": "formal-mass",
+ "Seed": 20261015,
+ "Starts": [
+  "commonRoleSmall",
+  "commonRoleMid"
+ ],
+ "BudgetCallsPerStart": 32,
+ "SearchAngleStep_deg": 10,
+ "ValidationAngleStep_deg": 1,
+ "RefinementAngleStep_deg": 0.5,
+ "RepairIterations": 8,
+ "RepairRule": "At most eight synchronous upgrades per start or common candidate. Upgrade every violating group using native lt_select_upgrade; global displacement/frequency violation upgrades every group. On unresolved stability boxes only, increase every group area by at least 10 percent using the lightest eligible catalogue row. Recheck all scenarios after each repair. Exhausted candidates remain unqualified.",
+ "ConnectionScenarios": [
+  {
+   "Name": "original",
+   "K2_kNm": 0,
+   "K3_kNm": "Inf"
+  },
+  {
+   "Name": "isotropic2500",
+   "K2_kNm": 2500,
+   "K3_kNm": 2500
+  },
+  {
+   "Name": "isotropic25000",
+   "K2_kNm": 25000,
+   "K3_kNm": 25000
+  }
+ ],
+ "ConnectionMeaning": "Per physical member end, relative to shared node, at the original released M2 locations. K3 is modified at the same ends. These are sensitivity scenarios, not measured joint properties or joint-cost models.",
+ "MeshSegments": [
+  4,
+  8
+ ],
+ "CommonCandidateRule": "Validate both search starts at 1 degree, select the lighter passing nominal candidate, and repair that single vector against all declared scenarios at 1 degree. Final acceptance requires every scenario at 0.5 degree and continuous-direction stability on both n4 and n8 meshes. The section vector and N remain identical across scenarios. All tested candidates and failed repairs are retained.",
+ "FeasibilityTolerance": 1e-06,
+ "Partitions": "Run all 24 development cases before the 24 evaluation cases. Code, budget, rules and thresholds are fixed across both blocks.",
+ "PrimaryDecision": "Use the symmetric contrast intervals and one-percent decision in mass_design_planned.json for A1 and A2, reported separately for nominal and common-qualified feasible domains. A failed sufficient box is unresolved. Only qualified candidates provide upper bounds.",
+ "SecondaryMetrics": [
+  "search incumbent contrast, explicitly not optimum contrast",
+  "start and budget trajectory",
+  "direction-grid change",
+  "continuous box cost and rejection",
+  "n4/n8 qualification agreement",
+  "common qualification mass penalty",
+  "governing group and constraint"
+ ],
+ "ParallelWorkers": 4
+}

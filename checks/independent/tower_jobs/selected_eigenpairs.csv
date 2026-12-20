@@ -1,0 +1,6 @@
+Job,SelectedPositiveMode,AbaqusFactor,FactorSource
+core_C005_T1_k2_2500_k3_Inf_a30_n8,4,5.73429,MSG Lanczos requested eigenvalues
+core_C005_T1_k2_2500_k3_Inf_a30_n8_positive,1,5.73429,MSG Lanczos requested eigenvalues
+core_C005_T1_k2_Inf_k3_2500_a30_n8,1,2.8768,MSG Lanczos requested eigenvalues
+core_C005_T1_k2_Inf_k3_2500_a30_n8_positive,1,2.8768,MSG Lanczos requested eigenvalues
+core_C005_T4_k2_2500_k3_Inf_a30_n8_subspace,1,5.376301,MSG final converged SUBSPACE iteration

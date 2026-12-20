@@ -1,0 +1,4 @@
+CaseID,Start,Evaluations,Mass_kg,MaxResponse,Governing,OriginalPass,TightPass,Sections
+C014_T1,commonRoleSmall,69,385547.328645519,1.00006107974432,slenderness,1,0,185 57 13 183 41 14
+C014_T1,commonRoleMid,73,390838.016003585,0.957632038272906,slenderness,1,1,185 55 11 185 43 13
+C014_T1,commonRoleLarge,61,412288.723591867,0.964038514151061,stability,1,1,194 64 17 184 41 19

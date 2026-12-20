@@ -1,0 +1,6 @@
+Case,Values,OriginalFastUsable,NewFastUsable,MaximumScaledDifference,MaximumDirectScaledDifference,NewAlgorithm,CorrectionIterations,Pass
+"random signed, repeated ranges",1500,1,1,0,1.6376491582361e-15,exact_range_moment_discretize_corrected,0,1
+"S-N knee adjacent doubles",384,1,1,0,1.38987710710906e-15,exact_range_moment_discretize_corrected,1,1
+"zero underflow overflow",6,0,0,0,0,exact_range_moment_discretize_corrected,0,1
+"empty positive counts",1500,1,1,0,0,exact_range_moment_prefix_suffix,0,1
+"exceptional range fallback",1500,0,0,0,0,exact_range_moment_prefix_suffix,0,1

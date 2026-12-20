@@ -1,0 +1,5 @@
+Level,Domain,EvaluationComparisons,OuterUnits,Supported,Refuted,Unresolved,UniformDecision
+A1,nominal,12,4,0,0,12,unresolved
+A1,common,12,4,0,0,12,unresolved
+A2,nominal,4,4,0,0,4,unresolved
+A2,common,4,4,0,0,4,unresolved

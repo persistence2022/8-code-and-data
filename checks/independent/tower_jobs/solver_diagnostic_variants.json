@@ -1,0 +1,26 @@
+[
+  {
+    "source": "checks\\independent\\tower_jobs\\core_C005_T1_k2_2500_k3_Inf_a30_n8\\core_C005_T1_k2_2500_k3_Inf_a30_n8.inp",
+    "source_sha256": "2f9e289244a314d492c65d1384ad9568b8f30b004776789959bf9c9a8b5bdf28",
+    "variant": "checks\\independent\\tower_jobs\\core_C005_T1_k2_2500_k3_Inf_a30_n8_positive\\core_C005_T1_k2_2500_k3_Inf_a30_n8_positive.inp",
+    "variant_sha256": "6267a347f3d23ea4e5b6112071c4c7bf958945d645bd645562cc36d40db58ac7"
+  },
+  {
+    "source": "checks\\independent\\tower_jobs\\core_C005_T1_k2_Inf_k3_2500_a30_n8\\core_C005_T1_k2_Inf_k3_2500_a30_n8.inp",
+    "source_sha256": "2e007ae15f9d6b92c1350af536570c0675747c378e3230417ae14daef8a4f7c7",
+    "variant": "checks\\independent\\tower_jobs\\core_C005_T1_k2_Inf_k3_2500_a30_n8_positive\\core_C005_T1_k2_Inf_k3_2500_a30_n8_positive.inp",
+    "variant_sha256": "5924daa426cef2eed99ff888752f0a86dda0e6f472a354a80c6db02fcbb37eb5"
+  },
+  {
+    "source": "checks\\independent\\tower_jobs\\core_C005_T4_k2_2500_k3_Inf_a30_n8\\core_C005_T4_k2_2500_k3_Inf_a30_n8.inp",
+    "source_sha256": "502a1adcc3ad0c7dcb0924b66229838fc8f9e9b825f09dd1a92e159384b82c44",
+    "variant": "checks\\independent\\tower_jobs\\core_C005_T4_k2_2500_k3_Inf_a30_n8_positive\\core_C005_T4_k2_2500_k3_Inf_a30_n8_positive.inp",
+    "variant_sha256": "b400d9cc755ce30cd4167c32422763b6034846afd20857725ed93aa88487eadd"
+  },
+  {
+    "source": "checks\\independent\\tower_jobs\\core_C005_T4_k2_2500_k3_Inf_a30_n8\\core_C005_T4_k2_2500_k3_Inf_a30_n8.inp",
+    "source_sha256": "502a1adcc3ad0c7dcb0924b66229838fc8f9e9b825f09dd1a92e159384b82c44",
+    "variant": "checks\\independent\\tower_jobs\\core_C005_T4_k2_2500_k3_Inf_a30_n8_static\\core_C005_T4_k2_2500_k3_Inf_a30_n8_static.inp",
+    "variant_sha256": "db70e31e5cdb10f1cb32e12e5b845d7c8fc2d7284f2a2b446133068aebcd70c7"
+  }
+]

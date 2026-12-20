@@ -1,0 +1,7 @@
+Tolerance,Faces,Families,Cases,Braces,AffectedBraces,AffectedCases,AffectedFamilies,AffectedX3,SupportAt08,SupportAt08AffectedX3,SupportAt1,SupportAt1AffectedX3
+0.0001,4,21,42,1608,264,16,11,5,8,5,3,3
+0.0001,6,19,38,2736,648,18,12,6,7,5,3,3
+0.0001,All,40,80,4344,912,34,23,11,15,10,6,6
+1e-06,4,21,42,1608,264,16,11,5,8,5,3,3
+1e-06,6,19,38,2736,648,18,12,6,7,5,3,3
+1e-06,All,40,80,4344,912,34,23,11,15,10,6,6

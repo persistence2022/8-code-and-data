@@ -1,0 +1,23 @@
+{
+  "access_date": "2026-12-04",
+  "repository": "callumrollo/cmcrameri",
+  "commit": "5e4853d6ea536810965d900d512598aa4c706307",
+  "commit_date": "2026-12-01T14:56:55Z",
+  "files": {
+    "batlow.txt": {
+      "url": "https://raw.githubusercontent.com/callumrollo/cmcrameri/5e4853d6ea536810965d900d512598aa4c706307/cmcrameri/cmaps/batlow.txt",
+      "sha256": "918dd393177e126685437f234f4c1f7c8a446437c1c68820f3bc1a8423e91bd1",
+      "bytes": 6912
+    },
+    "vik.txt": {
+      "url": "https://raw.githubusercontent.com/callumrollo/cmcrameri/5e4853d6ea536810965d900d512598aa4c706307/cmcrameri/cmaps/vik.txt",
+      "sha256": "b959387b728050a1a28fd26d1c393428eefaadb5a3eb76637f5993fe69579692",
+      "bytes": 6912
+    },
+    "cmcrameri_LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/callumrollo/cmcrameri/5e4853d6ea536810965d900d512598aa4c706307/LICENSE.txt",
+      "sha256": "f8ccecbeb9687f6b09a2cb13f12521c067ccb111280d1ea632c9500131b83e3b",
+      "bytes": 1166
+    }
+  }
+}

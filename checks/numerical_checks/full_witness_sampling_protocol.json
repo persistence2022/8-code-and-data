@@ -1,0 +1,26 @@
+{
+ "Schema": "study_checks-fixed-common-witness-material-sampling",
+ "Cases": "All 48 inherited common-qualified witnesses; exact CommonIDs, geometry, catalogue and mass retained.",
+ "Connections": [
+  "original: k2=0,k3=Inf",
+  "isotropic2500: k2=k3=2500",
+  "isotropic25000: k2=k3=25000"
+ ],
+ "AngleStep_deg": 0.5,
+ "FibreAngles_deg": "0:7.5:352.5 (48 fibres)",
+ "StationFractions": "0:0.125:1 (9 stations)",
+ "FeasibilityTolerance": 1e-06,
+ "FreshEnvelopeCalls": 144,
+ "SearchOrRepairCalls": 0,
+ "Workers": 4,
+ "MaxThreadsPerWorker": 4,
+ "PrimaryOutputs": [
+  "per-scenario acceptance and exact same-vector mass",
+  "all-three-scenario witness qualification",
+  "global and member fatigue changes against archived half-degree baseline",
+  "any qualification crossing without repair"
+ ],
+ "InheritedStability": "Reuse archived successful n4/n8 continuous-direction box records for matching section IDs, geometry and connection. Verify that the two revised fatigue material-point grids preserve the prepared FE model, sections and physical springs.",
+ "FailureHandling": "Retain failed outcomes and exceptions. Only accepted witnesses supply upper masses.",
+ "Inference": "The analysis reuses the previously evaluated blocks and fixed section vectors. Qualification applies to the specified refined finite grid."
+}

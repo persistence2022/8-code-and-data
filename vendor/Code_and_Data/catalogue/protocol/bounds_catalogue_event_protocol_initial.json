@@ -1,0 +1,23 @@
+{
+ "schema": "post-evaluation-catalogue-event-mechanism",
+ "purpose": "Enumerate the finite catalogue eligibility events, verify the previously numerical boundary brackets, and explain the catalogue/group changes responsible for C002's sufficient-certificate loss while its archived X3 upper witness is held fixed.",
+ "scope": "All 80 original topology cases on u_g in [0.8,1.0], with an outcome-informed mechanism analysis of C002.",
+ "event_algebra": "For group g and catalogue entry j, u_event = q_g/(T_lambda*r_j), q_g=max_i(K_i*L_i/lambda_i). With circular sections r_j^2=(D_j^2+(D_j-2*t_j)^2)/16. Catalogue ordering and event-square ordering can be evaluated with exact rational arithmetic on supplied decimal geometry.",
+ "exact_input_scope": "Rational event enumeration treats the supplied CSV decimals as exact encoded inputs.",
+ "numeric_event_enclosure_decimal_places": 40,
+ "event_enclosure_algorithm": "For an event-square rational a/b, compute k=floor(sqrt(a*10^(2d)/b)) by integer square root; [k/10^d,(k+1)/10^d] encloses the positive event parameter. Sort events using their exact rational squares, not rounded decimal coordinates.",
+ "mass_enclosure": "Area and all raw geometric masses equal pi times a rational coefficient. Enclose pi by exact rational alternating-series bounds for the Machin formula, using 100 terms for arctan(1/5) and 30 terms for arctan(1/239); propagate the stated scalar mass guard. This validates scalar comparisons for encoded input decimals only.",
+ "planned_outputs": [
+  "All effective lower-mass staircase events for all 80 cases, including exact event-square numerator and denominator, 40-decimal enclosures, total before/after masses and simultaneous group-change count",
+  "All effective group transitions with group/panel/member class, old and new catalogue rows, D,t,r,area, total group length, before/after mass contribution and controlling slenderness member identifiers",
+  "All 40 fixed-witness certificate boundaries for strict direction and one-percentage-point criteria identified by event enumeration and compared with previous bisection brackets",
+  "All 1680 previous case-grid lower masses verified against the event staircase representation",
+  "C002 first-loss event decomposition with Lambda group contributions, fixed X3 upper mass and before/after contrast endpoints",
+  "A mechanism figure showing the full C002 staircase, focused boundary view, changed-group contributions, and old/new section properties",
+  "An independent MATLAB double-precision event enumeration and cross-check of all event and boundary outputs"
+ ],
+ "classification_policy": "Only report definite pass/fail if the rational mass enclosure establishes it; otherwise return arithmetic-unresolved. Group changes may be simultaneous only when exact event squares coincide. Loss of certificate means unresolved optimum ordering, never a proved reverse ranking.",
+ "display_policy": "Show the full [0.8,1.0] staircase and a clearly identified C002 zoom [0.8,0.81]. Connecting sloped interpolants must not be presented as exact catalogue evolution.",
+ "unchanged_quantities": "Original geometry, K, section grouping, catalogue, loads, other acceptance targets and the archived X3 upper witness are held fixed. The calculation evaluates the lower relaxation.",
+ "validation_tolerances": "MATLAB/Python event coordinates within 1e-12, lower masses within 1e-8+1e-11*mass; original 1e-10 bisection brackets must contain the encoded-input event enclosure up to 1e-12 scalar coordinate slack. Any change of event ordering inside 1e-12 is reported, not silently hidden."
+}

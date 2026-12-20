@@ -1,0 +1,17 @@
+{
+ "ForceModel": "Fixed geometry, linear elastic first-order displacement, constant linear connection springs, dead nodal loads and uniformly distributed lattice gravity. Each element-end signed compression equals a+b cos(theta)+c sin(theta) for each load row.",
+ "EndPointCoverage": "Envelope both element ends, thereby bounding the linear axial-force variation within each straight subsegment. Average force is retained only as a separate comparison.",
+ "ArithmeticGuard": "Add 1e-10 times max(1, maximum absolute end-force coefficient/envelope scale) N to each compression upper bound, then clamp negative values to zero. This is explicit numerical padding, not validated interval arithmetic.",
+ "AcceptanceFactor": 1.000001,
+ "AngleSectorWidths_deg": [
+  360,
+  90,
+  30,
+  10,
+  5
+ ],
+ "Algorithm": "First test the componentwise compression envelope over all 16 rows and all angles. If not positive, test each load row; recursively subdivide only failed angular sectors using the declared widths. A design passes continuous-direction frozen-stress stability only if all leaf sectors for all load rows pass at AcceptanceFactor. Failure of a box is unresolved; assess selected actual center states separately to distinguish conservative rejection from a model instability.",
+ "Operator": "Uncondensed end-rotation energy with exact constant-stress beam-column bending operator. Preserve fixed-end internal-mode and pole checks before condensation; numerical subsegments are not physical buckling supports.",
+ "Verification": "Zero-load positive definiteness; harmonic implementation checked at 270 and 17.3 degrees for every load row; direct end-force values must lie below sector upper bounds; n4/n8 and independent code checks on development designs before evaluation. Constant-force classical columns provide implementation benchmarks.",
+ "Scope": "Frozen-first-order-stress elastic stability is qualified continuously in wind direction. Strength, local rule, displacement and fatigue acceptance use their specified angle grid."
+}

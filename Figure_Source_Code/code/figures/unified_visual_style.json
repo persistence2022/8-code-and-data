@@ -1,0 +1,176 @@
+{
+  "target_figure_width_mm": 170,
+  "source_matlab_width_mm": 180,
+  "background": "#FFFFFF",
+  "palette": {
+    "X3": "#0072B2",
+    "Lambda": "#D55E00",
+    "teal": "#007F66",
+    "purple": "#77558E",
+    "sky": "#56A4C5",
+    "ink": "#17242E",
+    "reference": "#68747D",
+    "original": "#9AA5AD",
+    "structure": "#C7D0D5",
+    "grid": "#DCE2E6",
+    "annotation": "#475E6C"
+  },
+  "topology": {
+    "X3": {
+      "colour": "#0072B2",
+      "marker": "o"
+    },
+    "Lambda": {
+      "colour": "#D55E00",
+      "marker": "^"
+    }
+  },
+  "restraint": {
+    "original": "#9AA5AD",
+    "250": "#56A4C5",
+    "2500": "#007F66",
+    "25000": "#77558E",
+    "infinity": "#17242E"
+  },
+  "mechanism": {
+    "direct_spring": "#007F66",
+    "axial_redistribution": "#D55E00",
+    "net": "#17242E"
+  },
+  "energy_components": {
+    "M2": "#007F66",
+    "M3": "#77558E"
+  },
+  "partition_classes": {
+    "row": {
+      "colour": "#007F66",
+      "code": "R"
+    },
+    "angle": {
+      "colour": "#0072B2",
+      "code": "A"
+    },
+    "unresolved": {
+      "colour": "#9AA5AD",
+      "code": "U"
+    },
+    "untested": "blank pale cell"
+  },
+  "discrete_mode_branches": {
+    "colours": [
+      "#0072B2",
+      "#D55E00",
+      "#007F66",
+      "#77558E",
+      "#56A4C5",
+      "#68747D"
+    ],
+    "line_styles": [
+      "solid",
+      "dashed",
+      "dashdot",
+      "dotted",
+      "solid",
+      "dashed"
+    ],
+    "sparse_markers": [
+      "none",
+      "none",
+      "none",
+      "none",
+      "square",
+      "x"
+    ],
+    "smallest_ordered_factor": "dark ink open circles"
+  },
+  "F20_member_sampling": {
+    "shape": "topology circle or triangle",
+    "original_restraint": "open",
+    "finite_restraint": "filled"
+  },
+  "line_width_pt_at_target": {
+    "primary": 1.25,
+    "auxiliary": 0.9,
+    "bound_interval": 1.25,
+    "summary": 1.5,
+    "reference": 0.75,
+    "axes": 0.65,
+    "table_rule": 0.5,
+    "ordinary_structure": 0.65,
+    "undeformed_geometry": 0.4,
+    "flow": 0.95,
+    "region_border": 0.55
+  },
+  "markers_at_target": {
+    "ordinary_pt": 4.5,
+    "dense_pt": 3.5,
+    "selected_pt": 5.5,
+    "edge_pt": 0.75,
+    "lower_bound": "open topology marker",
+    "upper_bound": "filled topology marker",
+    "selected_minimum": "diamond with fill reflecting lower or upper bound"
+  },
+  "font_at_target": {
+    "family": "Times New Roman",
+    "axis_label_pt": 9.5,
+    "tick_legend_pt": 9,
+    "annotation_pt": 9,
+    "panel_label_pt": 11,
+    "panel_label_bold": true,
+    "office_math_family": "Cambria Math"
+  },
+  "line_semantics": {
+    "own_field": "solid",
+    "frozen_field": "dashed",
+    "lower_bound": "dashed",
+    "upper_bound": "solid",
+    "reference": "dotted",
+    "F15_original": "solid",
+    "F15_2500": "dashed",
+    "F15_25000": "dashdot"
+  },
+  "priority": [
+    "Use topology colour and redundant marker shape in direct topology comparisons.",
+    "Encode restraint or intervention by line style when topology occupies colour.",
+    "When topology is the ratio being plotted, use colour for restraint level.",
+    "Keep categorical identities independent of continuous scalar colour maps.",
+    "Protect scientific fill semantics, selected minima and data based stroke width from generic normalization."
+  ],
+  "continuous": {
+    "F15_energy": {
+      "map": "batlow",
+      "input": "log10(member bending energy fraction)",
+      "limits": [
+        -7,
+        -0.5228787452803376
+      ],
+      "low_label": "at or below 1e-7",
+      "high_fraction": 0.3,
+      "shared_across_panels": true,
+      "linewidth_pt": "0.55 + 0.8*v where v is normalized log energy within the common limits"
+    },
+    "F16_ratio": {
+      "map": "vik",
+      "centre": 1,
+      "limits": "1 plus or minus max(abs(all compared ratios minus 1))",
+      "shared_across_panels": true
+    }
+  },
+  "legend": {
+    "frame": false,
+    "samples_match_data": true,
+    "place_clear_of_data": true,
+    "assignment": "panel specific unless encodings coincide",
+    "placement": "empty plot region or dedicated strip adjoining the panel"
+  },
+  "panel_titles": {
+    "F01": "retain",
+    "graphical_abstract": "retain",
+    "quantitative_figures": "parenthesized lowercase markers only"
+  },
+  "panel_labels": {
+    "anchor": "upper left",
+    "format": "parenthesized lowercase letter",
+    "bold": true
+  }
+}

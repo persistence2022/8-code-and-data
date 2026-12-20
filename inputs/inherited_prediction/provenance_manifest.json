@@ -1,0 +1,86 @@
+{
+ "Meaning": "Ridge model, training inputs, grouped folds, preprocessing parameters and comparison results.",
+ "Files": [
+  {
+   "RelativePath": "frozen_weights.json",
+   "Bytes": 5911,
+   "SHA256": "278f1f7d657128de354dc04b1e9751b2851c0b5cb1631c71a2f042bb92a9e21c"
+  },
+  {
+   "RelativePath": "config/formal_lock.json",
+   "Bytes": 1482,
+   "SHA256": "cd9076c75456b36346f4303f963d0a7dfd9588cbee61db6c112b4053e13f46ec"
+  },
+  {
+   "RelativePath": "results/confirmation_evaluation/evaluation_detail.csv",
+   "Bytes": 28157,
+   "SHA256": "6e6f5bbe3a8bdefbb839cd147ca1b4095b271533f357f65c5269f9bc110b638c"
+  },
+  {
+   "RelativePath": "results/confirmation_evaluation/evaluation_metrics.csv",
+   "Bytes": 687,
+   "SHA256": "3825b81289c496354fe05d0921aae43ca859d30e2bfebb52fcd9ebe4d1df8344"
+  },
+  {
+   "RelativePath": "results/confirmation_predictions_initial/pair_inputs.csv",
+   "Bytes": 28433,
+   "SHA256": "1ac1d500b87828e2a60b71cad3621b1ede8b44cf621b0c05a062a63b194537a7"
+  },
+  {
+   "RelativePath": "results/confirmation_predictions_initial/predictions.csv",
+   "Bytes": 25451,
+   "SHA256": "0798e6ce725a4c2f934f231749153db001975842e97c597149bf05aab06bc58a"
+  },
+  {
+   "RelativePath": "results/confirmatory_initial/case_comparison.csv",
+   "Bytes": 18388,
+   "SHA256": "9fe1dbd5b182eb16267c445e1ce40001f051ab6475bff603f4bb0456acd64c32"
+  },
+  {
+   "RelativePath": "results/confirmatory_initial/search_summary.csv",
+   "Bytes": 72949,
+   "SHA256": "064f9c298b46ed238ececa4e3d013de124ebe72d08997040d186c0e0cbe48e69"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/cv_tuning_scores.csv",
+   "Bytes": 1727,
+   "SHA256": "b140c12b17a3a5b2018d5879268269b51a6ccef74b9c44b88a488ab232b43d67"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/fold_scaling.csv",
+   "Bytes": 53594,
+   "SHA256": "17d279891b284d3c5f5510063213db44e7cb3df5d8b1d152db5b8608de7f55c4"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/model_lock.mat",
+   "Bytes": 90208,
+   "SHA256": "65c2f7a3b8d66e2627da0a7a4814a869134757124d8d331abc52d3c8498e145d"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/model_lock_sha256.txt",
+   "Bytes": 66,
+   "SHA256": "92fa941b219529cc9525519b53dadd5cabb8752ea5ba3502085c80d81ef6a557"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/prediction_source_manifest.csv",
+   "Bytes": 2711,
+   "SHA256": "672197d8788a8c97f6540092c204c81c3b3e757a3ca9db30d1793b28153d5532"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/selected_tuning_oof.csv",
+   "Bytes": 1803,
+   "SHA256": "de4cc2d60257786f77dc79471f4276eeb808af1ed59087921285d5345ddeb0c3"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/training_manifest.csv",
+   "Bytes": 1697,
+   "SHA256": "68b0b304f1a506b3a7abb81c2cb517bdbd0effbc27169486f42df9822cb28bef"
+  },
+  {
+   "RelativePath": "results/prediction_training_initial/training_pair_table.csv",
+   "Bytes": 10022,
+   "SHA256": "9bc13297a7d2490edcd335a9ac2df3178270dfbb07a713e97a56b151e958bcdf"
+  }
+ ],
+ "FrozenWeightJSONSHA256": "278f1f7d657128de354dc04b1e9751b2851c0b5cb1631c71a2f042bb92a9e21c"
+}

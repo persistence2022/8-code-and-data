@@ -1,0 +1,5 @@
+Hypothesis,Level,Domain,EvaluationContrasts,OuterUnits,Supported,Refuted,Unresolved,UniformClaimDecision
+D H3,A1,nominal,12,4,0,0,12,unresolved
+D H3,A1,common,12,4,0,0,12,unresolved
+D H3,A2,nominal,4,4,0,0,4,unresolved
+D H3,A2,common,4,4,0,0,4,unresolved

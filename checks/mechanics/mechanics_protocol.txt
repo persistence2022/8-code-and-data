@@ -1,0 +1,13 @@
+Physical rotational stiffness protocol
+
+The primary matrix uses the two archived C005 section designs, load row LC3, twelve directions from 0 to 330 degrees in increments of 30 degrees, and four numerical segments per physical member. The physical M2 stiffness at each originally released M2 endpoint is 0, 250, 1000, 2500, 10000, 100000 or Inf kN m/rad. Other releases are retained and the original M3 coordinates remain tied. Each direction includes its own static axial field and the field from the original connection. Reference fields from the tied M2 and M3 case are also used at operator stiffness 0 and 2500. Exact duplicate states are reused. This matrix contains 360 states.
+
+The additional scenarios use M2 stiffness 2500 or Inf and M3 stiffness 2500 or 25000 kN m/rad. Both relative rotations are assigned at the same physical endpoints that originally released M2. Numerical subdivision points remain interpolation nodes. The two topologies, twelve directions and two axial field choices add 192 states. The complete initial matrix contains 552 states.
+
+For each topology, eight segment checks use the controlling sampled directions for primary M2 stiffness 0, 2500 and Inf and for M2 stiffness Inf with each finite M3 stiffness. The selected finite M3 states also include the frozen original force control. The original force field is reconstructed at the same finer mesh. Exact duplicate states are reused.
+
+The four selected controlling cases at primary M2 stiffness 2500 and at M2 stiffness Inf with M3 stiffness 2500 are evaluated at direction offsets of plus and minus 10 and 20 degrees. This local refinement contains sixteen additional states. The reported directional minima refer to the actual direction sets.
+
+Verification includes analytical beams, generic model preparation and archived API comparisons, physical stiffness endpoint comparisons, section and mass invariants, declared force field identity, monotonicity with a fixed original field, and cache identity and byte rejection tests.
+
+The saved outputs contain native MATLAB states, six near threshold modes, material bending energy, spring energy, axial fields, compact tables and source identities. Frozen force states are controlled numerical operator interventions. The factor is the proportional signed prestress elastic stability threshold of the fixed section design. Inf ties the specified relative coordinate. Physical spring values are parameter scenarios. The separate witness qualification checks all sixteen load rows.

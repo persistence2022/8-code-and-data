@@ -1,0 +1,60 @@
+{
+ "Topologies": [
+  1,
+  4
+ ],
+ "BudgetCalls": 192,
+ "EngineeringMargin": 0.01,
+ "PredictionRule": {
+  "MinimumScoredFamilies": 36,
+  "MaximumMAE": 0.05,
+  "MinimumRelativeMAEReduction": 0.1,
+  "Comparators": [
+   "geometry",
+   "geometry_lowerbound"
+  ],
+  "PrimaryModel": "geometry_lowerbound_gravity_stability"
+ },
+ "PredictionSourceSignature": "db1f401cd7063b3ee1f031e0ce17bf6339013f60c1a6d9d026dd1383073de7e5",
+ "StartTypes": [
+  "commonRoleSmall",
+  "commonRoleMid",
+  "commonRoleLarge"
+ ],
+ "PredictionOptions": {
+  "TopologyPair": [
+   1,
+   4
+  ],
+  "ExpectedBudgetCalls": 192,
+  "RequiredStarts": [
+   "commonRoleSmall",
+   "commonRoleMid",
+   "commonRoleLarge"
+  ],
+  "MinimumFeasibleStarts": 1,
+  "SignTolerance": 0.01,
+  "AllowPilotTraining": false,
+  "Folds": 5,
+  "MinimumTrainingFamilies": 6,
+  "Lambdas": [
+   0.1,
+   1,
+   10,
+   100
+  ],
+  "Bases": [
+   "linear",
+   "quadratic"
+  ],
+  "TrainingContextID": "1efceaee87dc7ba61382e50e2381f18741f474e5acd3efc4419fd20f42bb77a3",
+  "Purpose": "training"
+ },
+ "Angles": {
+  "SearchStepDeg": 5,
+  "ValidationStepDeg": 1
+ },
+ "Response": "Signed symmetric contrast between the lightest masses passing the one degree check from the three prescribed starts.",
+ "SpreadRule": "All finite spreads are admissible. The default threshold in pred_options is positive infinity.",
+ "TrainingContextID": "1efceaee87dc7ba61382e50e2381f18741f474e5acd3efc4419fd20f42bb77a3"
+}

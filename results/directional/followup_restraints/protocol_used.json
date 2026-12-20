@@ -1,0 +1,27 @@
+{
+ "Question": "Does continuous-direction comparison conservatism depend on modal concentration and rotational restraint?",
+ "Designs": [
+  "D01_N06_T1",
+  "D01_N06_T4"
+ ],
+ "ConnectionScenarios": [
+  "original k2=0 k3=Inf",
+  "isotropic k2=k3=2500",
+  "isotropic k2=k3=25000"
+ ],
+ "ConnectionUnits": "kN m/rad per physical member end",
+ "Segments": 4,
+ "RelativeFactorMultipliers": [
+  1.0001,
+  1.02
+ ],
+ "ReferenceFactor": "Freshly recomputed full-circle comparison-operator lower factor for each design/scenario, retaining its near-threshold mode.",
+ "AngleSectorWidths_deg": [
+  360,
+  90,
+  30,
+  10
+ ],
+ "Analysis": "Report all12 refinement cases, including unresolved outcomes. Relate top1/top5 material bending-energy fractions to the compression peak direction of the dominant member. Positive material energy localization is descriptive; fixed-direction mechanical interventions are evaluated separately.",
+ "Checks": "Fresh harmonic construction, independent all-row sector coverage check, harmonic samples within bounds, stable source bytes. Original unit-factor mass qualifications remain unchanged."
+}

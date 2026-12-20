@@ -1,0 +1,53 @@
+{
+ "Schema": "fatigue-material-point-resolution-biaxial",
+ "Cases": [
+  "D01_N06_T1",
+  "D01_N06_T4"
+ ],
+ "ConnectionScenarios_kNm": [
+  [
+   0,
+   "Inf"
+  ],
+  [
+   2500,
+   2500
+  ]
+ ],
+ "SectionRule": "The inherited nominal witness vector and all parameters other than the specified material-point grids are fixed.",
+ "LoadAngleStep_deg": 0.5,
+ "MaterialPointGrids": [
+  {
+   "Name": "inherited",
+   "FibreStep_deg": 15,
+   "SpatialIntervals": 4
+  },
+  {
+   "Name": "fibre-refined",
+   "FibreStep_deg": 7.5,
+   "SpatialIntervals": 4
+  },
+  {
+   "Name": "station-refined",
+   "FibreStep_deg": 15,
+   "SpatialIntervals": 8
+  },
+  {
+   "Name": "joint-refined",
+   "FibreStep_deg": 7.5,
+   "SpatialIntervals": 8
+  }
+ ],
+ "Execution": "Sixteen fresh full-envelope calls use the exact s3 fatigue partition, including fresh inherited-grid controls. The shared Markov input cache is hash-verified.",
+ "Metrics": [
+  "Maximum fatigue damage",
+  "Maximum memberwise damage increase",
+  "Relative global damage increase",
+  "Overall constraint ratio",
+  "Within-envelope acceptance at 1+1e-6",
+  "Critical member, fibre, station and load direction",
+  "Recorded ULS rows versus distinct numerical vectors"
+ ],
+ "ResolutionDiagnostic": "A change above 0.5 percent in global maximum fatigue damage is labelled material for this numerical sensitivity analysis. Every change and acceptance crossing is reported. Nested-grid damage must not decrease beyond the scaled 1e-10 numerical tolerance.",
+ "Scope": "Two inherited development geometries and four geometry/connection states. Qualification is evaluated on each specified material-point grid."
+}

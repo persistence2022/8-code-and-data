@@ -1,0 +1,19 @@
+{
+  "job": "core_beam_anisotropic_a",
+  "k2_kNm_per_rad": 2500,
+  "k3_kNm_per_rad": 25000,
+  "E_MPa": 206000.0,
+  "I_mm4": 3029067138.1889963,
+  "L_mm": 10000.0,
+  "P_N": 10000.0,
+  "rigid_rotation_check": false,
+  "input_sha256": "85485192dd5b3c55875eb9f768a421b311839bdae2673edc59b7cab700549c78",
+  "expected_k2_global_z": {
+    "mid_displacement_magnitude_mm": 0.3289563125378507,
+    "end_moment_magnitude_Nmm": 245487.8043549923
+  },
+  "expected_k3_global_y": {
+    "mid_displacement_magnitude_mm": 0.29208337967228004,
+    "end_moment_magnitude_Nmm": 2086148.7148942165
+  }
+}

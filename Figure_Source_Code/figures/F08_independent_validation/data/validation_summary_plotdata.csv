@@ -1,0 +1,53 @@
+Group,Case,Check,Value,Limit,Unit,Comparison,RatioToLimit,Pass,ComponentChecks
+Analytical relative-spring beam,core_beam_anisotropic_a:k2,displacement,1.993324966997062e-08,1e-05,relative,<=,0.0019933249669970617,True,1
+Analytical relative-spring beam,core_beam_anisotropic_a:k2,end moment,1.7170061309931593e-08,1e-05,relative,<=,0.0017170061309931591,True,1
+Analytical relative-spring beam,core_beam_anisotropic_a:k3,displacement,1.0045851666276763e-08,1e-05,relative,<=,0.0010045851666276762,True,1
+Analytical relative-spring beam,core_beam_anisotropic_a:k3,end moment,1.3385904954639597e-08,1e-05,relative,<=,0.0013385904954639595,True,1
+Analytical relative-spring beam,core_beam_anisotropic_b:k2,displacement,1.0045851666276763e-08,1e-05,relative,<=,0.0010045851666276762,True,1
+Analytical relative-spring beam,core_beam_anisotropic_b:k2,end moment,1.3385904954639597e-08,1e-05,relative,<=,0.0013385904954639595,True,1
+Analytical relative-spring beam,core_beam_anisotropic_b:k3,displacement,1.993324966997062e-08,1e-05,relative,<=,0.0019933249669970617,True,1
+Analytical relative-spring beam,core_beam_anisotropic_b:k3,end moment,1.7170061309931593e-08,1e-05,relative,<=,0.0017170061309931591,True,1
+Analytical relative-spring beam,core_beam_rigid_common_rotation:common_rigid_rotation,displacement,1.4901161138336505e-09,1e-07,mm,<=,0.014901161138336505,True,1
+Analytical relative-spring beam,core_beam_rigid_common_rotation:common_rigid_rotation,relative rotation,0.0,1e-10,rad,<=,0.0,True,1
+Analytical relative-spring beam,core_beam_rigid_common_rotation:common_rigid_rotation,max residual force/moment,3.0969038444794705e-09,0.0001,"N or N mm, mixed zero residual",<=,3.0969038444794705e-05,True,1
+Independent Abaqus tower,core_C005_T1_k2_2500_k3_Inf_a30_n8_positive,positive factor discrepancy,0.00010264442425125936,0.001,relative,<=,0.10264442425125936,True,1
+Independent Abaqus tower,core_C005_T1_k2_2500_k3_Inf_a30_n8_positive,1 - translation MAC,5.417839077370701e-07,0.001,dimensionless,<=,0.0005417839077370701,True,1
+Independent Abaqus tower,core_C005_T1_k2_Inf_k3_2500_a30_n8_positive,positive factor discrepancy,0.00017987163028042758,0.001,relative,<=,0.17987163028042757,True,1
+Independent Abaqus tower,core_C005_T1_k2_Inf_k3_2500_a30_n8_positive,1 - translation MAC,3.8861754259045256e-08,0.001,dimensionless,<=,3.8861754259045256e-05,True,1
+Independent Abaqus tower,core_C005_T4_k2_2500_k3_Inf_a30_n8_subspace,positive factor discrepancy,2.207556574925728e-05,0.001,relative,<=,0.02207556574925728,True,1
+Independent Abaqus tower,core_C005_T4_k2_2500_k3_Inf_a30_n8_subspace,1 - translation MAC,1.211586959648514e-07,0.001,dimensionless,<=,0.0001211586959648514,True,1
+Independent geometry and bound,48 designs / 8 outer blocks,section_Area_mm2,4.833860249346498e-15,1e-09,scaled error,<=,4.833860249346498e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,section_I_mm4,4.558148270544988e-15,1e-09,scaled error,<=,4.558148270544988e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,section_J_mm4,4.491509260172551e-15,1e-09,scaled error,<=,4.491509260172551e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,section_W_mm3,4.5734695689701474e-15,1e-09,scaled error,<=,4.5734695689701476e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,section_RadiusGyration_mm,4.8526315615168255e-15,1e-09,scaled error,<=,4.852631561516825e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,section_MassPerLength_kg_per_mm,4.440885437343464e-15,1e-09,scaled error,<=,4.440885437343464e-06,True,763
+Independent geometry and bound,48 designs / 8 outer blocks,member_length,2.020756929744084e-14,1e-09,scaled error,<=,2.020756929744084e-05,True,6492
+Independent geometry and bound,48 designs / 8 outer blocks,member_angle,1.45448944841318e-14,1e-09,scaled error,<=,1.45448944841318e-05,True,6492
+Independent geometry and bound,48 designs / 8 outer blocks,member_node_coordinates,0.0,1e-09,scaled error,<=,0.0,True,38952
+Independent geometry and bound,48 designs / 8 outer blocks,group_total_length,7.384837716345041e-15,1e-09,scaled error,<=,7.384837716345041e-06,True,714
+Independent geometry and bound,48 designs / 8 outer blocks,group_maximum_length,0.0,1e-09,scaled error,<=,0.0,True,714
+Independent geometry and bound,48 designs / 8 outer blocks,minimum_area,0.0,1e-09,scaled error,<=,0.0,True,714
+Independent geometry and bound,48 designs / 8 outer blocks,minimum_section_row,0.0,1e-09,scaled error,<=,0.0,True,714
+Independent geometry and bound,48 designs / 8 outer blocks,group_lower_mass,6.65817484250221e-15,1e-09,scaled error,<=,6.658174842502209e-06,True,714
+Independent geometry and bound,48 designs / 8 outer blocks,case_mass_lower_bound,4.7279954950497846e-15,1e-09,scaled error,<=,4.727995495049784e-06,True,48
+Independent geometry and bound,48 designs / 8 outer blocks,physical_member_count,0.0,1e-09,scaled error,<=,0.0,True,48
+Independent geometry and bound,48 designs / 8 outer blocks,face_angle,2.37979781998523e-15,1e-09,scaled error,<=,2.3797978199852296e-06,True,48
+Independent geometry and bound,48 designs / 8 outer blocks,matched_Db_mm,0.0,1e-09,scaled error,<=,0.0,True,24
+Independent geometry and bound,48 designs / 8 outer blocks,matched_Eta,0.0,1e-09,scaled error,<=,0.0,True,24
+Independent geometry and bound,48 designs / 8 outer blocks,matched_Edge,0.0,1e-09,scaled error,<=,0.0,True,24
+Independent geometry and bound,48 designs / 8 outer blocks,matched_Nseg,0.0,1e-09,scaled error,<=,0.0,True,24
+Continuous direction development,D01_N06_T1,harmonic reconstruction,1.26819282594749e-13,1e-10,relative,<=,0.0012681928259474899,True,80
+Continuous direction development,D01_N06_T1,positive containment violation,0,1e-06,N,<=,0.0,True,1
+Continuous direction development,D01_N06_T1,root positive energy matches,1,1,boolean,==,,True,1
+Continuous direction development,D01_N06_T4,harmonic reconstruction,9.69012757208345e-14,1e-10,relative,<=,0.000969012757208345,True,80
+Continuous direction development,D01_N06_T4,positive containment violation,0,1e-06,N,<=,0.0,True,1
+Continuous direction development,D01_N06_T4,root positive energy matches,1,1,boolean,==,,True,1
+Sector and recursion diagnostics,D01_N06_T1 harmonic field,maximum scaled sector error,3.764971933618806e-13,1e-12,scaled error,<=,0.3764971933618806,True,75264
+Sector and recursion diagnostics,synthetic over-pole field,complete failed-leaf coverage,1,1,boolean,==,,True,1152
+Cache and acceptance guard,SectionIDs,expected rejection,1,1,boolean,==,,True,1
+Cache and acceptance guard,ConnectionSpring,expected rejection,1,1,boolean,==,,True,1
+Cache and acceptance guard,Geometry,expected rejection,1,1,boolean,==,,True,1
+Cache and acceptance guard,LoadMatrix,expected rejection,1,1,boolean,==,,True,1
+Cache and acceptance guard,Options,expected rejection,1,1,boolean,==,,True,1
+Cache and acceptance guard,SubunitAcceptanceFactor,expected rejection,1,1,boolean,==,,True,1

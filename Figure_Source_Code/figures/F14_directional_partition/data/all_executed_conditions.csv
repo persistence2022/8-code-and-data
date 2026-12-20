@@ -1,0 +1,37 @@
+CaseID,Topology,K2_kNm_rad,K3_kNm_rad,Segments,Beta,Alpha,RootPass,AdaptivePass,Method,Trials,FailingRows,DeepestLevel,Seconds,Run,TrialPath,DuplicateOfEarlierCondition
+D01_N06_T1,1,0,Inf,4,1.02,3.86230803966522,False,False,unresolved,69,1,4,3.5822525,fresh_reference,results/directional/fresh_reference/D01_N06_T1_n4_beta102_trials.csv,False
+D01_N06_T1,1,0,Inf,4,1.1,4.16523416042328,False,False,unresolved,69,1,4,3.5043596,fresh_reference,results/directional/fresh_reference/D01_N06_T1_n4_beta110_trials.csv,False
+D01_N06_T1,1,0,Inf,8,1.02,3.86230803966522,False,False,unresolved,69,1,4,7.4596979,fresh_reference,results/directional/fresh_reference/D01_N06_T1_n8_beta102_trials.csv,False
+D01_N06_T4,4,0,Inf,4,1.02,2.19800658702851,False,False,unresolved,69,1,4,2.8351119,fresh_reference,results/directional/fresh_reference/D01_N06_T4_n4_beta102_trials.csv,False
+D01_N06_T4,4,0,Inf,4,1.1,2.37039926052094,False,False,unresolved,173,3,4,6.724165,fresh_reference,results/directional/fresh_reference/D01_N06_T4_n4_beta110_trials.csv,False
+D01_N06_T4,4,0,Inf,8,1.02,2.19800658702851,False,False,unresolved,69,1,4,6.134143,fresh_reference,results/directional/fresh_reference/D01_N06_T4_n8_beta102_trials.csv,False
+D01_N06_T1,1,0,Inf,4,1.0001,3.78695516712666,False,False,unresolved,45,1,4,2.5021231,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k0_beta1000100_trials.csv,False
+D01_N06_T1,1,0,Inf,4,1.02,3.86230803966522,False,False,unresolved,69,1,4,3.579895,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k0_beta1020000_trials.csv,True
+D01_N06_T1,1,2500,2500,4,1.0001,2.01849735605717,False,True,row partition,17,0,1,1.2829701,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k2500_beta1000100_trials.csv,False
+D01_N06_T1,1,2500,2500,4,1.02,2.05866143703461,False,True,row partition,17,0,1,1.2949198,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k2500_beta1020000_trials.csv,False
+D01_N06_T1,1,25000,25000,4,1.0001,5.0235383067131,False,True,row partition,17,0,1,1.2769893,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k25000_beta1000100_trials.csv,False
+D01_N06_T1,1,25000,25000,4,1.02,5.12349672317505,False,True,row partition,17,0,1,1.2592731,followup_restraints,results/directional/followup_restraints/D01_N06_T1_k25000_beta1020000_trials.csv,False
+D01_N06_T4,4,0,Inf,4,1.0001,2.15512390949726,False,False,unresolved,45,1,4,1.871013,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k0_beta1000100_trials.csv,False
+D01_N06_T4,4,0,Inf,4,1.02,2.1980065870285,False,False,unresolved,69,1,4,2.8044679,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k0_beta1020000_trials.csv,True
+D01_N06_T4,4,2500,2500,4,1.0001,2.08690767884254,False,True,row partition,17,0,1,0.8880775,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k2500_beta1000100_trials.csv,False
+D01_N06_T4,4,2500,2500,4,1.02,2.12843298912048,False,True,row partition,17,0,1,0.9053204,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k2500_beta1020000_trials.csv,False
+D01_N06_T4,4,25000,25000,4,1.0001,3.92705749573708,False,True,row partition,17,0,1,0.9077216,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k25000_beta1000100_trials.csv,False
+D01_N06_T4,4,25000,25000,4,1.02,4.00519812583923,False,True,row partition,17,0,1,0.9223709,followup_restraints,results/directional/followup_restraints/D01_N06_T4_k25000_beta1020000_trials.csv,False
+D01_N06_T1,1,2500,2500,4,1.1,2.22012507915497,False,True,row partition,17,0,1,1.8600207,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k2500_beta110_trials.csv,False
+D01_N06_T1,1,2500,2500,4,1.25,2.52286940813065,False,True,row partition,17,0,1,1.6654744,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k2500_beta125_trials.csv,False
+D01_N06_T1,1,2500,2500,4,1.5,3.02744328975677,False,True,angle partition,41,6,2,3.2862018,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k2500_beta150_trials.csv,False
+D01_N06_T1,1,25000,25000,4,1.1,5.52533960342407,False,True,row partition,17,0,1,1.4541406,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k25000_beta110_trials.csv,False
+D01_N06_T1,1,25000,25000,4,1.25,6.27879500389099,False,True,row partition,17,0,1,1.4949631,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k25000_beta125_trials.csv,False
+D01_N06_T1,1,25000,25000,4,1.5,7.53455400466919,False,True,row partition,17,0,1,1.3546212,frontier_amplification,results/directional/frontier_amplification/D01_N06_T1_k25000_beta150_trials.csv,False
+D01_N06_T4,4,2500,2500,4,1.1,2.29536890983582,False,True,row partition,17,0,1,1.3292285,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k2500_beta110_trials.csv,False
+D01_N06_T4,4,2500,2500,4,1.25,2.60837376117706,False,True,row partition,17,0,1,1.206368,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k2500_beta125_trials.csv,False
+D01_N06_T4,4,2500,2500,4,1.5,3.13004851341248,False,False,unresolved,173,3,4,11.8864563,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k2500_beta150_trials.csv,False
+D01_N06_T4,4,25000,25000,4,1.1,4.31933131217957,False,True,row partition,17,0,1,1.1690025,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k25000_beta110_trials.csv,False
+D01_N06_T4,4,25000,25000,4,1.25,4.90833103656769,False,False,unresolved,173,3,4,10.593782,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k25000_beta125_trials.csv,False
+D01_N06_T4,4,25000,25000,4,1.5,5.88999724388123,False,False,unresolved,225,4,4,12.8939171,frontier_amplification,results/directional/frontier_amplification/D01_N06_T4_k25000_beta150_trials.csv,False
+D01_N06_T1,1,0,Inf,4,1.02,3.86230803966522,False,False,unresolved,69,1,4,4.6043738,fresh_repeat,results/directional/fresh_repeat/D01_N06_T1_n4_beta102_trials.csv,True
+D01_N06_T1,1,0,Inf,4,1.1,4.16523416042328,False,False,unresolved,69,1,4,4.2459846,fresh_repeat,results/directional/fresh_repeat/D01_N06_T1_n4_beta110_trials.csv,True
+D01_N06_T1,1,0,Inf,8,1.02,3.86230803966522,False,False,unresolved,69,1,4,9.2327822,fresh_repeat,results/directional/fresh_repeat/D01_N06_T1_n8_beta102_trials.csv,True
+D01_N06_T4,4,0,Inf,4,1.02,2.19800658702851,False,False,unresolved,69,1,4,3.552126,fresh_repeat,results/directional/fresh_repeat/D01_N06_T4_n4_beta102_trials.csv,True
+D01_N06_T4,4,0,Inf,4,1.1,2.37039926052094,False,False,unresolved,173,3,4,7.0555458,fresh_repeat,results/directional/fresh_repeat/D01_N06_T4_n4_beta110_trials.csv,True
+D01_N06_T4,4,0,Inf,8,1.02,2.19800658702851,False,False,unresolved,69,1,4,6.3596121,fresh_repeat,results/directional/fresh_repeat/D01_N06_T4_n8_beta102_trials.csv,True

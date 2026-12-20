@@ -1,0 +1,15 @@
+{
+ "Rule": "Two cases selected after inspecting the angular sweep. Retain the absolute factor from four subsegments for the calculation with eight subsegments.",
+ "Pairs": [
+  [
+   1,
+   2500,
+   1.5
+  ],
+  [
+   4,
+   25000,
+   1.25
+  ]
+ ]
+}

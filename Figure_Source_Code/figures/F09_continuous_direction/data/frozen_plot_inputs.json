@@ -1,0 +1,53 @@
+{
+ "Scope": "Harmonic compression and full circle factors for the selected meshes.",
+ "Files": [
+  {
+   "Path": "box_mesh_factors.csv",
+   "SHA256": "38dc8a1038cf9691c991827217329bc5796ae597b101131342bf1eeaf0d15a26"
+  },
+  {
+   "Path": "D01_N06_T1_n1.mat",
+   "SHA256": "d0acde0f9b99387951422cb067f6a82ceb13fbb905180dd4e3d9da23a8a78212"
+  },
+  {
+   "Path": "D01_N06_T1_n2.mat",
+   "SHA256": "043e07f1b61f6b9699f557523b9d2898488526452305749c53b636495b0c74de"
+  },
+  {
+   "Path": "D01_N06_T1_n4.mat",
+   "SHA256": "791f0889ab339eedef14b58175ec876fd262707018824bcb6d58f32265250025"
+  },
+  {
+   "Path": "D01_N06_T1_n8.mat",
+   "SHA256": "8ec3ada3e884e3fde5ade004f0d3350debcf1a36c526c219a36ef6c8291ea40d"
+  },
+  {
+   "Path": "D01_N06_T4_n1.mat",
+   "SHA256": "af99c6a47eca356c49a9d8e55a126ed7383ab9bac68d2b2db6038de238d17c1b"
+  },
+  {
+   "Path": "D01_N06_T4_n2.mat",
+   "SHA256": "7f557e97da6dfeb4ed627ae805479b3000c37ca455f4de7c61fd917e1b73d336"
+  },
+  {
+   "Path": "D01_N06_T4_n4.mat",
+   "SHA256": "27823c137a684b63eeaf0b07196296a4198f43ab95418816756b3a1ed21bc72c"
+  },
+  {
+   "Path": "D01_N06_T4_n8.mat",
+   "SHA256": "bb6d584012b3bd2613e1860c1bef10d109679d8c1214b9ebcda24afd5e1fbe6f"
+  },
+  {
+   "Path": "force_envelopes.csv",
+   "SHA256": "8daa8439c0615270caf744aeaae5463fb3d4707e2e03de1b4a86ed0976a50f2b"
+  },
+  {
+   "Path": "scope.json",
+   "SHA256": "a3eac53f23a63677d2bc1061daa4c1a5a16cb50f5b7ec5c6db2ca6f50083912a"
+  },
+  {
+   "Path": "source_manifest.csv",
+   "SHA256": "3591960b4fcec984fa105671f5fe0079b11ee77b676a2440a659f66faf561d89"
+  }
+ ]
+}

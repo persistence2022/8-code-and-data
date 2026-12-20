@@ -1,0 +1,72 @@
+{
+ "Type": "Exploratory perturbations selected by the equilibrium secant",
+ "Selection": "Four numerically most negative own signed log secants across both topologies.",
+ "SelectedSecants": [
+  {
+   "CaseID": "C005_T4",
+   "AngleDeg": "30.0",
+   "ForceField": "own",
+   "VaryingAxis": "2",
+   "OtherAxisStiffness_kNm": "250.0",
+   "LowStiffness_kNm": "10000.0",
+   "HighStiffness_kNm": "100000.0",
+   "LowFactor": "4.70399403572083",
+   "HighFactor": "4.69057035446167",
+   "SignedLogSecantSensitivity": "-0.0012411080329278192",
+   "SignedOrdinaryRelativeChange": "-0.0028536773552908425"
+  },
+  {
+   "CaseID": "C005_T4",
+   "AngleDeg": "30.0",
+   "ForceField": "own",
+   "VaryingAxis": "2",
+   "OtherAxisStiffness_kNm": "1000.0",
+   "LowStiffness_kNm": "10000.0",
+   "HighStiffness_kNm": "100000.0",
+   "LowFactor": "4.91732597351074",
+   "HighFactor": "4.90466260910034",
+   "SignedLogSecantSensitivity": "-0.001119861275909185",
+   "SignedOrdinaryRelativeChange": "-0.0025752542090186755"
+  },
+  {
+   "CaseID": "C005_T4",
+   "AngleDeg": "30.0",
+   "ForceField": "own",
+   "VaryingAxis": "2",
+   "OtherAxisStiffness_kNm": "250.0",
+   "LowStiffness_kNm": "2500.0",
+   "HighStiffness_kNm": "10000.0",
+   "LowFactor": "4.71063303947449",
+   "HighFactor": "4.70399403572083",
+   "SignedLogSecantSensitivity": "-0.0010173594028740891",
+   "SignedOrdinaryRelativeChange": "-0.0014093655137274222"
+  },
+  {
+   "CaseID": "C005_T4",
+   "AngleDeg": "30.0",
+   "ForceField": "own",
+   "VaryingAxis": "2",
+   "OtherAxisStiffness_kNm": "1000.0",
+   "LowStiffness_kNm": "2500.0",
+   "HighStiffness_kNm": "10000.0",
+   "LowFactor": "4.9233603477478",
+   "HighFactor": "4.91732597351074",
+   "SignedLogSecantSensitivity": "-0.0008846702957145116",
+   "SignedOrdinaryRelativeChange": "-0.001225661704778545"
+  }
+ ],
+ "PerturbationFactor": 1.01,
+ "Center": "geometric mean of selected stiffness interval; other-axis stiffness unchanged",
+ "StatesPerSelection": [
+  "center own",
+  "minus own",
+  "plus own",
+  "minus fixed-center-force",
+  "plus fixed-center-force"
+ ],
+ "Purpose": "Validate weak nonmonotonic own response against fixed-force monotonicity and split simple-root log sensitivity into each-axis spring energy and axial-field derivative contributions.",
+ "RootMeaning": "Signed generalized Hermite buckling spectrum, exact production thresholds also computed; no dynamic frequency interpretation.",
+ "NearDegeneracyRule": "Report spectral gap and avoid claiming unique individual derivative when root is near-degenerate.",
+ "SupplementalSpectralMeshRule": "Refine EVERY completed n4 exact state with abs(RitzRelativeDifference)>0.001 to n8; regenerate corresponding n8 P0 field. Original states remain recorded.",
+ "SubspaceCheckRule": "For first-mode MAC<0.999 compare exact first vector to QR span of Ritz roots within1percent of first; individual mode overlap may be arbitrary for a near-repeated root."
+}

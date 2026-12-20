@@ -1,0 +1,68 @@
+{
+ "Schema": "study-mass-design",
+ "Seed": 20261015,
+ "Topologies": [
+  1,
+  4
+ ],
+ "Edge": 4,
+ "DevelopmentDb_mm": [
+  26750,
+  33750
+ ],
+ "DevelopmentEta": [
+  0.47,
+  0.67
+ ],
+ "EvaluationDb_mm": [
+  28750,
+  31750
+ ],
+ "EvaluationEta": [
+  0.52,
+  0.62
+ ],
+ "ReferenceX3FaceAngles_deg": [
+  40,
+  45,
+  50
+ ],
+ "CandidatePanelCounts": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "PanelAssignment": "Order the three counts from largest to smallest for the angle targets 40, 45 and 50 degrees. Minimize the sum of squared angle errors. Break ties in lexicographic order of the ascending count triple.",
+ "IndependentUnit": "Each geometry block links three panel counts and two bracing alternatives.",
+ "SmokeCases": "Development block D01 at the assigned 45-degree X3 target, both topologies",
+ "SmokeStart": "commonRoleMid",
+ "SmokeBudgetCallsPerCase": 8,
+ "SearchAngleStep_deg": 10,
+ "FinalAngleStep_deg": 1,
+ "RefinementAngleStep_deg": 0.5,
+ "PrimaryMetric": "Symmetric minimum-mass contrast interval: [2(L_X-U_L)/(L_X+U_L), 2(U_X-L_L)/(U_X+L_L)]",
+ "PrimaryAdvantageThreshold": 0.01,
+ "Decision": "Support the stated at-least-one-percent X3 advantage only if every specified evaluation block has both feasible domains witnessed and contrast upper bound <= -0.01; refute this uniform amplitude claim if any lower endpoint > -0.01; otherwise unresolved. Certificates refer only to the specified discrete design/acceptance/scenario set.",
+ "A1": "Compare fixed common external geometry and panel count.",
+ "A2": "At a fixed external geometry each topology selects its own panel count from the SAME declared three-count set. Lower bound = min_N L_TN; upper = min_N qualified U_TN. Each selected section vector and panel count stay fixed across load and mechanical scenarios.",
+ "RetainedAcceptance": "Original catalogue, groups, physical member spans, K=1, utilization target 0.8, strength and stability screening, D/t rule, displacement and fatigue predicates. Frequency remains disabled.",
+ "AdditionalStabilityQualification": "Same section vector under declared connection scenarios; positive-energy stable lower factor >= 1 at all evaluated load rows/directions. Added qualification keeps the original necessary lower bound valid; upper witness must be recomputed. Physical joint calibration remains unavailable unless supported by a separate source record.",
+ "NumericalUncertainty": "Report direction and mesh changes, solver residuals, search-start and budget sensitivity, bound widths and unresolved intervals on the deterministic geometry grid.",
+ "NoOutcomeDrivenExclusion": true
+}

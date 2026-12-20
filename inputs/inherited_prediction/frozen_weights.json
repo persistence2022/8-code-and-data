@@ -1,0 +1,213 @@
+{
+ "Schema": "frozen-ridge-coefficients",
+ "OriginalMATRelativePath": "results/prediction_training_initial/model_lock.mat",
+ "OriginalMATFileSHA256": "d2740820ffe2dc2272b6a156819670f24b9053faa675b4a98804b0e25ff07c60",
+ "OriginalModelPayloadSHA256": "54f8aff0ce715f0f55d2d2f6e43aa69b5a77b915642b4c7bd5f5c6f751c0eb1f",
+ "OriginalCreatedLocal": "2026-09-15 12:09:00",
+ "LockedInputHashes": {
+  "TrainingPairTableFileSHA256": "9bc13297a7d2490edcd335a9ac2df3178270dfbb07a713e97a56b151e958bcdf",
+  "TrainingManifestSHA256": "68b0b304f1a506b3a7abb81c2cb517bdbd0effbc27169486f42df9822cb28bef",
+  "TuningScoresSHA256": "b140c12b17a3a5b2018d5879268269b51a6ccef74b9c44b88a488ab232b43d67",
+  "PredictionSourceSHA256": "db1f401cd7063b3ee1f031e0ce17bf6339013f60c1a6d9d026dd1383073de7e5"
+ },
+ "Models": [
+  {
+   "Name": "geometry",
+   "Columns": [
+    "Edge",
+    "Nseg",
+    "Db_mm",
+    "Eta"
+   ],
+   "SelectedCandidate": 1,
+   "TuningFamilyMAE": 0.06359827472116454,
+   "Basis": "linear",
+   "Fit": {
+    "Mean": [
+     5.0,
+     5.666666666666667,
+     18000.0,
+     0.5499999999999999
+    ],
+    "Scale": [
+     1.0,
+     1.7480147469502527,
+     1632.993161855452,
+     0.11180339887498945
+    ],
+    "Beta": [
+     -0.17664328212860902,
+     -0.08316532753760757,
+     0.09333699460817,
+     0.04721067098394717,
+     0.07690474027052006
+    ],
+    "Lambda": 0.1,
+    "TrainingRowCount": 12.0
+   }
+  },
+  {
+   "Name": "lowerbound",
+   "Columns": [
+    "LBCatalogueMargin",
+    "LBContinuousMargin",
+    "OtherLBShareDifference",
+    "LogCatalogueInflationMean"
+   ],
+   "SelectedCandidate": 1,
+   "TuningFamilyMAE": 0.06970794329289318,
+   "Basis": "linear",
+   "Fit": {
+    "Mean": [
+     -0.8715915542951442,
+     -0.9481437268068291,
+     0.07457618494189364,
+     0.15814703628167331
+    ],
+    "Scale": [
+     0.08285408028167589,
+     0.06953837942193505,
+     0.03515521084233798,
+     0.057538473266230364
+    ],
+    "Beta": [
+     -0.17664328212860894,
+     0.03879063231501531,
+     0.0059124708594910005,
+     0.1062142616783645,
+     -0.021290536273110994
+    ],
+    "Lambda": 0.1,
+    "TrainingRowCount": 12.0
+   }
+  },
+  {
+   "Name": "geometry_lowerbound",
+   "Columns": [
+    "Edge",
+    "Nseg",
+    "Db_mm",
+    "Eta",
+    "LBCatalogueMargin",
+    "LBContinuousMargin",
+    "OtherLBShareDifference",
+    "LogCatalogueInflationMean"
+   ],
+   "SelectedCandidate": 1,
+   "TuningFamilyMAE": 0.06796563325971644,
+   "Basis": "linear",
+   "Fit": {
+    "Mean": [
+     5.0,
+     5.666666666666667,
+     18000.0,
+     0.5499999999999999,
+     -0.8715915542951442,
+     -0.9481437268068291,
+     0.07457618494189364,
+     0.15814703628167331
+    ],
+    "Scale": [
+     1.0,
+     1.7480147469502527,
+     1632.993161855452,
+     0.11180339887498945,
+     0.08285408028167589,
+     0.06953837942193505,
+     0.03515521084233798,
+     0.057538473266230364
+    ],
+    "Beta": [
+     -0.17664328212860897,
+     -0.05911876297942711,
+     0.0249757347793576,
+     0.032637819695407626,
+     0.04930406740443156,
+     0.03066274423982567,
+     -0.008449872064719989,
+     0.05022945050224817,
+     0.018267978884162768
+    ],
+    "Lambda": 0.1,
+    "TrainingRowCount": 12.0
+   }
+  },
+  {
+   "Name": "geometry_lowerbound_gravity_stability",
+   "Columns": [
+    "Edge",
+    "Nseg",
+    "Db_mm",
+    "Eta",
+    "LBCatalogueMargin",
+    "LBContinuousMargin",
+    "OtherLBShareDifference",
+    "LogCatalogueInflationMean",
+    "GravityBendingMean",
+    "GravityBendingDifference",
+    "CompressionEulerMean",
+    "CompressionEulerDifference"
+   ],
+   "SelectedCandidate": 2,
+   "TuningFamilyMAE": 0.07736793226581441,
+   "Basis": "linear",
+   "Fit": {
+    "Mean": [
+     5.0,
+     5.666666666666667,
+     18000.0,
+     0.5499999999999999,
+     -0.8715915542951442,
+     -0.9481437268068291,
+     0.07457618494189364,
+     0.15814703628167331,
+     0.009112505901625385,
+     -0.004581961179594704,
+     0.015829342316528525,
+     -0.01583851511284938
+    ],
+    "Scale": [
+     1.0,
+     1.7480147469502527,
+     1632.993161855452,
+     0.11180339887498945,
+     0.08285408028167589,
+     0.06953837942193505,
+     0.03515521084233798,
+     0.057538473266230364,
+     0.0043316371683615965,
+     0.002514469582157203,
+     0.011997788636631257,
+     0.011973680090889139
+    ],
+    "Beta": [
+     -0.17664328212860894,
+     -0.02112343249806224,
+     0.009635367091320964,
+     0.013364717503463429,
+     0.026665304862787613,
+     0.025298481171383537,
+     0.022565482489011867,
+     0.029729936874569082,
+     0.005142422386352639,
+     0.0005082007900690425,
+     0.0026222018609269766,
+     -0.00898697819687999,
+     0.0038489507919032954
+    ],
+    "Lambda": 1.0,
+    "TrainingRowCount": 12.0
+   }
+  }
+ ],
+ "ExportMethod": "Read actual numeric Mean/Scale/Beta/Lambda/TrainingRowCount datasets through the installed HDF5 library. No MATLAB process or fitting.",
+ "Interpretation": "Model name/column order follows SHA-verified pred_feature_sets.m and pred_train.m; basis is the recorded selected candidate, checked against actual lambda and coefficient dimensions. The MATLAB payload hash and MAT byte hash are distinct.",
+ "ExporterSHA256": "ec6426f80e8e12bfe84f63cbaca528c07756cb282dac609f3d83e6420797777f",
+ "HDF5DLLSHA256": "9628cf18a8cb633614910c150442616ebe6e70a52f0fadfbe5e16fd2ebca9f4b",
+ "PackageMATFileSHA256": "65c2f7a3b8d66e2627da0a7a4814a869134757124d8d331abc52d3c8498e145d",
+ "PackageInputHashes": {
+  "TrainingPairTableFileSHA256": "9bc13297a7d2490edcd335a9ac2df3178270dfbb07a713e97a56b151e958bcdf",
+  "TrainingManifestSHA256": "68b0b304f1a506b3a7abb81c2cb517bdbd0effbc27169486f42df9822cb28bef",
+  "TuningScoresSHA256": "b140c12b17a3a5b2018d5879268269b51a6ccef74b9c44b88a488ab232b43d67"
+ }
+}

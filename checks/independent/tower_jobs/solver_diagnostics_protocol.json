@@ -1,0 +1,7 @@
+{
+ "reason": "Original Lambda no-window Lanczos fails; signed prestress produces positive and negative buckling eigenvalues. Retain source decks. Select smallest positive factor, not mode 1 or ODB frameValue.",
+ "source": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-buckle.htm",
+ "change": "Lanczos requests 10 modes with minimum eigenvalue 0. Static perturbation variant checks constraints. Geometry, sections, springs, loads and mesh unchanged.",
+ "acceptance": "Original protocol factor and MAC criteria unchanged. Solver completion must be read from logs, not shell exit code.",
+ "follow_up": "If positive-window fails, use documented SUBSPACE with 10 modes, 30 iteration vectors and 100 iterations; this changes numerical extraction only."
+}

@@ -1,0 +1,685 @@
+{
+  "job": "core_beam_rigid_common_rotation",
+  "steps": {
+    "LINEAR": [
+      {
+        "mode": null,
+        "value": 0.0,
+        "description": "Increment      0: Base State",
+        "fields": {
+          "U": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "UR": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "RF": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "RM": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "SF": [
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "SM": [
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "mode": null,
+        "value": 2.2200000334640245e-16,
+        "description": "Increment      1: Step Time =   2.2200E-16",
+        "fields": {
+          "U": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.10000000149011612,
+                -0.20000000298023224
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.10000000149011612,
+                -0.20000000298023224
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.05000000074505806,
+                -0.10000000149011612
+              ]
+            }
+          ],
+          "UR": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                1.9999999494757503e-05,
+                9.999999747378752e-06
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                1.9999999494757503e-05,
+                9.999999747378752e-06
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                1.9999999494757503e-05,
+                9.999999747378752e-06
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                1.9999999494757503e-05,
+                9.999999747378752e-06
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                1.9999999494757503e-05,
+                9.999999747378752e-06
+              ]
+            }
+          ],
+          "RF": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                6.663476194435081e-13,
+                -5.330780847127847e-13
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                6.663476058909809e-14,
+                -5.330780847127847e-13
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "RM": [
+            {
+              "node": 1,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                3.3881317890172014e-11,
+                2.5410987203322577e-10
+              ]
+            },
+            {
+              "node": 2,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                -0.0,
+                -3.3881317890172014e-11,
+                -2.96461521998026e-10
+              ]
+            },
+            {
+              "node": 11,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 12,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": 13,
+              "element": null,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "SF": [
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "SM": [
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                0.0,
+                -5.161506222428613e-10,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                2.0646024889714454e-09,
+                1.290376583362729e-09,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 1,
+              "instance": "PART-1-1",
+              "data": [
+                2.0646024889714454e-09,
+                2.0646024889714454e-09,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                3.0969038444794705e-09,
+                7.742259611198676e-10,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                1.5484519222397353e-09,
+                1.290376583362729e-09,
+                0.0
+              ]
+            },
+            {
+              "node": null,
+              "element": 2,
+              "instance": "PART-1-1",
+              "data": [
+                1.0323012444857227e-09,
+                5.161506222428613e-10,
+                0.0
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

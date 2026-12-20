@@ -1,0 +1,27 @@
+{
+  "SharedJobs": 60,
+  "IndependentMemberJobs": 8,
+  "SharedContinuationControlJobs": 8,
+  "Families": [
+    "C002",
+    "C001",
+    "C005"
+  ],
+  "Topologies": [
+    1,
+    4
+  ],
+  "SearchBudget": 16,
+  "SearchAngleStep_deg": 10,
+  "FinalAngleStep_deg": 1,
+  "Segments": 2,
+  "Stations": 33,
+  "WeakResponseRefinementThreshold": 0.995,
+  "RefinedSegments": 4,
+  "Workers": 8,
+  "OriginalAcceptanceTolerance": 0.0001,
+  "Acceptance": "Direct elastic plus phi-resistance screening and all retained geometric/drift/fatigue checks; no additional Euler moment magnification.",
+  "MassScope": "reference-member mass; connection hardware mass excluded; analytic initial curvature uses reference length in small-slope kinematics",
+  "InferenceScope": "scenario-wise budget-feasible masses and sufficient domain-matched bounds; common-design coverage is separately tested",
+  "Method": "constant signed first-order prestress per candidate/load/direction; continuous sine initial curvature, small rotation"
+}

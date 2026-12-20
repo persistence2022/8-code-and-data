@@ -1,0 +1,87 @@
+{
+  "CaseID": "V02_N04_T4",
+  "Context": "ac2f878b408768f24f7913af3c95636d066abb8298192919d739b37d524887ec",
+  "Partition": "evaluation",
+  "BlockID": "V02",
+  "FamilyID": "V02_N04",
+  "Topology": 4,
+  "Nseg": 4,
+  "LowerBound_kg": 125934.41039602188,
+  "NominalMass_kg": 329703.64786724414,
+  "NominalIDs": [
+    148,
+    56,
+    145,
+    47,
+    26,
+    138,
+    43,
+    25,
+    124,
+    48,
+    43
+  ],
+  "NominalMaxRatio": 0.96683020383097817,
+  "CommonQualified": true,
+  "CommonMass_kg": 329703.64786724414,
+  "CommonIDs": [
+    148,
+    56,
+    145,
+    47,
+    26,
+    138,
+    43,
+    25,
+    124,
+    48,
+    43
+  ],
+  "CommonMaxRatio": 0.96683020383097817,
+  "DirectionGridMaxDifference": 0,
+  "Starts": [
+    {
+      "Name": "commonRoleSmall",
+      "SearchMass_kg": 329703.64786724414,
+      "Mass_kg": 329703.64786724414,
+      "Pass": true,
+      "IDs": [
+        148,
+        56,
+        145,
+        47,
+        26,
+        138,
+        43,
+        25,
+        124,
+        48,
+        43
+      ]
+    },
+    {
+      "Name": "commonRoleMid",
+      "SearchMass_kg": 370328.99809454678,
+      "Mass_kg": 370328.99809454678,
+      "Pass": true,
+      "IDs": [
+        148,
+        63,
+        145,
+        54,
+        42,
+        140,
+        53,
+        41,
+        101,
+        75,
+        75
+      ]
+    }
+  ],
+  "SearchCalls": 64,
+  "NominalValidationCalls": 2,
+  "QualificationEnvelopeCalls": 6,
+  "StabilityBoxTrials": 9,
+  "ElapsedSeconds": 82.5863453
+}

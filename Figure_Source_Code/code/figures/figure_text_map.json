@@ -1,0 +1,459 @@
+{
+  "Replacements": [
+    {
+      "FigureID": "F02",
+      "SourceText": "40-50 deg reference band",
+      "DisplayText": "Reference band from 40 to 50 deg"
+    },
+    {
+      "FigureID": "F02",
+      "SourceText": "Face-projected angle (deg)",
+      "DisplayText": "Angle projected on a face (deg)"
+    },
+    {
+      "FigureID": "F02",
+      "SourceText": "Inherited domain: 40 paired geometries; shaded band from prior brace-angle design guidance.",
+      "DisplayText": "40 paired geometries. The shaded band follows prior guidance on brace angles."
+    },
+    {
+      "FigureID": "F02",
+      "SourceText": "Same outer shape and N; unequal brace angles.",
+      "DisplayText": "The same outer shape and N give unequal brace angles."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "Contrast: 200(U_{X3} - L_{\\Lambda})/(U_{X3} + L_{\\Lambda}); the retained witness has its original stated qualification.",
+      "DisplayText": "Contrast: 200(U_{X3} - L_{\\Lambda})/(U_{X3} + L_{\\Lambda}). The witness retains its stated qualification."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "Event locations from double-precision catalogue enumeration.",
+      "DisplayText": "Catalogue event locations follow the encoded acceptance predicates."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "Necessary-bound catalogue switches; X3 witness fixed.",
+      "DisplayText": "The necessary bound switches with X3 fixed."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "Certificate lost; true ordering unresolved.",
+      "DisplayText": "The certificate is lost and ordering is unresolved."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "One lower-relaxation group changes.",
+      "DisplayText": "One group in the lower relaxation changes."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "Fixed X3 witness; varied necessary-rule lower relaxation.",
+      "DisplayText": "Fixed X3 witness with a varied relaxation of the necessary rule."
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "b  C002: a discrete lower-bound transition",
+      "DisplayText": "b  C002: a discrete transition in the lower bound"
+    },
+    {
+      "FigureID": "F03",
+      "SourceText": "a  Catalogue-dependent certificate transitions",
+      "DisplayText": "a  Certificate transitions caused by catalogue choices"
+    },
+    {
+      "FigureID": "F04",
+      "SourceText": "Face-projected angle (deg)",
+      "DisplayText": "Angle projected on a face (deg)"
+    },
+    {
+      "FigureID": "F04",
+      "SourceText": "Necessary mass lower bounds; development/evaluation partition by outer-geometry block.",
+      "DisplayText": "Necessary mass lower bounds for development and evaluation blocks of outer geometry."
+    },
+    {
+      "FigureID": "F04",
+      "SourceText": "Lines connect discrete choices; diamonds mark min_N L within each topology and block.",
+      "DisplayText": "Lines connect choices and diamonds mark min_N L for each topology and block."
+    },
+    {
+      "FigureID": "F04",
+      "SourceText": "a  Eight outer-geometry blocks",
+      "DisplayText": "a  Eight blocks of outer geometry"
+    },
+    {
+      "FigureID": "F05",
+      "SourceText": "Physical M2 spring, k_2 (kN m/rad); k_3 = \\infty",
+      "DisplayText": "Physical M2 spring, k_2 (kN m/rad), with k_3 = \\infty"
+    },
+    {
+      "FigureID": "F05",
+      "SourceText": "C005 fixed sections, LC3; declared physical spring scenarios and sampled directions.",
+      "DisplayText": "C005 fixed sections under LC3 across the stated spring scenarios and sampled directions."
+    },
+    {
+      "FigureID": "F05",
+      "SourceText": "A: (2500, \\infty); B: (\\infty, 2500) for (k_2, k_3).",
+      "DisplayText": "A: (2500, \\infty) and B: (\\infty, 2500) for (k_2, k_3)."
+    },
+    {
+      "FigureID": "F05",
+      "SourceText": "b  Own-field directional response",
+      "DisplayText": "b  Directional response with own axial fields"
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Stability-factor ratio, X3 / \\Lambda",
+      "DisplayText": "Stability factor ratio, X3 / \\Lambda"
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "K: elastic connection operator; P: frozen axial field. Intervention acts on the original M2 release set.",
+      "DisplayText": "K: elastic connection operator. P: frozen axial field. The original M2 release set is retained."
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Fixed sections and masses; lines connect sampled stability factors.",
+      "DisplayText": "Sections and masses are fixed. Lines connect sampled stability factors."
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Common \\kappa gives member-dependent physical springs; crossed fields are auxiliary operator controls.",
+      "DisplayText": "Common \\kappa gives springs that vary by member. Crossed fields provide auxiliary operator controls."
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Inherited C005 intervention; LC3 at 0 and 30 degrees.",
+      "DisplayText": "C005 intervention under LC3 at 0 and 30 degrees."
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Shaded rows: self-consistent endpoints. White rows: crossed diagnostic operators.",
+      "DisplayText": "Shaded rows: equilibrium endpoints. White rows: crossed diagnostic operators."
+    },
+    {
+      "FigureID": "F06",
+      "SourceText": "Elastic stability factor; C005, fixed sections, original M2 release convention.",
+      "DisplayText": "Elastic stability factor for C005 with fixed sections and the original M2 release convention."
+    },
+    {
+      "FigureID": "F07",
+      "SourceText": "C005 fixed sections, LC3; selected near-threshold modal states at the labelled directions.",
+      "DisplayText": "C005 fixed sections under LC3. Selected modes near the threshold use the labelled directions."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "Analytical, cross-solver and arithmetic checks of the declared elastic model.",
+      "DisplayText": "Analytical solutions, independent solvers and arithmetic checks verify the stated elastic model."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "Five directions; 16 recorded load rows (14 distinct vectors).",
+      "DisplayText": "Five directions across 16 load rows representing 14 distinct vectors."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "48 witnesses / 2352 checks; 64 contrasts / 32 choices",
+      "DisplayText": "48 witnesses / 2352 checks. 64 contrasts / 32 choices."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "PASS  Sector-envelope and recursion tests",
+      "DisplayText": "PASS  Sector envelopes and recursion tests"
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "48 designs; 8 outer blocks; 60,324 arithmetic checks",
+      "DisplayText": "48 designs in 8 outer blocks with 60,324 arithmetic checks"
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "PASS  Geometry and lower-bound reconstruction",
+      "DisplayText": "PASS  Geometry and lower bound reconstruction"
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "A: 2500 / \\infty; B: \\infty / 2500 (C005).",
+      "DisplayText": "A: 2500 / \\infty and B: \\infty / 2500 for C005."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "Both limits: 10^{-3}; k_2 / k_3 in kN m/rad.",
+      "DisplayText": "Both limits: 10^{-3}. k_2 / k_3 in kN m/rad."
+    },
+    {
+      "FigureID": "F08",
+      "SourceText": "a  Analytical relative-spring beams",
+      "DisplayText": "a  Analytical beams with relative springs"
+    },
+    {
+      "FigureID": "F09",
+      "SourceText": "Full-circle bound",
+      "DisplayText": "Full circle bound"
+    },
+    {
+      "FigureID": "F09",
+      "SourceText": "Positive-energy factor lower bound",
+      "DisplayText": "Lower bound on positive energy factor"
+    },
+    {
+      "FigureID": "F09",
+      "SourceText": "Fixed development designs; all 16 load rows and all directions are covered by the compression box.",
+      "DisplayText": "For fixed development designs, the compression box covers all 16 load rows and all directions."
+    },
+    {
+      "FigureID": "F09",
+      "SourceText": "D01 N06 X3; numerical segment 225; load row 3.",
+      "DisplayText": "D01 N06 X3, numerical segment 225 under load row 3."
+    },
+    {
+      "FigureID": "F09",
+      "SourceText": "c  Continuous-direction comparison factor",
+      "DisplayText": "c  Comparison factor over continuous directions"
+    },
+    {
+      "FigureID": "F10",
+      "SourceText": "Development: 0 supported, 0 refuted, 12 unresolved; evaluation: 0, 0, 12.",
+      "DisplayText": "Development: 0 supported, 0 refuted and 12 unresolved. Evaluation: 0, 0 and 12."
+    },
+    {
+      "FigureID": "F10",
+      "SourceText": "a  Common-design mass intervals",
+      "DisplayText": "a  Mass intervals for common designs"
+    },
+    {
+      "FigureID": "F11",
+      "SourceText": "Dashed: -1% criterion. A2 combines min_N L and min_N U; diamonds identify the best available qualified witnesses.",
+      "DisplayText": "Dashed: -1% criterion. A2 combines min_N L and min_N U. Diamonds mark the best qualified witnesses."
+    },
+    {
+      "FigureID": "F11",
+      "SourceText": "Solid: U; dotted: L; diamond: min_N U",
+      "DisplayText": "Solid: U, dotted: L, diamond: min_N U"
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "The 0.5 degree grid qualifies sampled non-stability predicates; elastic stability uses the separate continuous box.",
+      "DisplayText": "The 0.5 degree grid tests other acceptance criteria while the continuous box qualifies elastic stability."
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "Execution with four concurrent workers; search and qualification included.",
+      "DisplayText": "Search and qualification run with four concurrent workers."
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "Fine-grid envelopes: 385",
+      "DisplayText": "Envelopes on fine grids: 385"
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "Continuous-box trials: 432",
+      "DisplayText": "Continuous box trials: 432"
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "c  Inherited per-case elapsed cost",
+      "DisplayText": "c  Recorded elapsed time per case"
+    },
+    {
+      "FigureID": "F12",
+      "SourceText": "Filled: D blocks; open: V blocks",
+      "DisplayText": "Filled: D blocks. Open: V blocks."
+    },
+    {
+      "FigureID": "F13",
+      "SourceText": "Upper-bound reduction needed (%)",
+      "DisplayText": "Required reduction in upper bound (%)"
+    },
+    {
+      "FigureID": "F13",
+      "SourceText": "q = 1.99 / 2.01. The horizontal line marks the largest lower-only target compatible with U_{\\Lambda}.",
+      "DisplayText": "q = 1.99 / 2.01. Horizontal line: certificate ceiling when only L_{\\Lambda} increases."
+    },
+    {
+      "FigureID": "F13",
+      "SourceText": "Compatible with current witnesses: 9/24 A1; 1/8 A2.",
+      "DisplayText": "Compatible with current witnesses: 9/24 A1 and 1/8 A2."
+    },
+    {
+      "FigureID": "F13",
+      "SourceText": "a  Geometry of the mass-ordering decision",
+      "DisplayText": "a  Geometry of the mass ordering decision"
+    },
+    {
+      "FigureID": "F14",
+      "SourceText": "Source load-row IDs",
+      "DisplayText": "Source load row IDs"
+    },
+    {
+      "FigureID": "F14",
+      "SourceText": "Test factor / full-circle box factor",
+      "DisplayText": "Test factor / full circle box factor"
+    },
+    {
+      "FigureID": "F14",
+      "SourceText": "n = 4 subsegments. X3 and \\Lambda symbols denote different fixed designs; all 16 recorded load rows are checked.",
+      "DisplayText": "n = 4 subsegments. X3 and \\Lambda denote distinct fixed designs. All 16 recorded load rows are checked."
+    },
+    {
+      "FigureID": "F14",
+      "SourceText": "Six source rows require 90-degree sectors.",
+      "DisplayText": "Six source rows require sectors of 90 degrees."
+    },
+    {
+      "FigureID": "F14",
+      "SourceText": "X3; k_2 = k_3 = 2500 kN m/rad",
+      "DisplayText": "X3 with k_2 = k_3 = 2500 kN m/rad"
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "Solid: X3; dashed: \\Lambda. Gray / green / purple match the three restraint scenarios.",
+      "DisplayText": "Solid: X3. Dashed: \\Lambda. Gray, green and purple identify the three restraint scenarios."
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "Gray: original geometry. Coloured mode amplitude is scaled to 3 m; darker lines carry greater material bending energy.",
+      "DisplayText": "Gray: original geometry. Coloured modes are scaled to 3 m. Darker lines carry greater material bending energy."
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "Box factor 5.0230; top 5 energy 28.2%",
+      "DisplayText": "Box factor 5.0230 with top 5 energy 28.2%"
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "Box factor 2.0183; top 5 energy 59.7%",
+      "DisplayText": "Box factor 2.0183 with top 5 energy 59.7%"
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "Box factor 3.7866; top 5 energy 100.0%",
+      "DisplayText": "Box factor 3.7866 with top 5 energy 100.0%"
+    },
+    {
+      "FigureID": "F15",
+      "SourceText": "a  Comparison-field modes in the same X3 design",
+      "DisplayText": "a  Modes of comparison fields for the same X3 design"
+    },
+    {
+      "FigureID": "F16",
+      "SourceText": "Cells: \\lambda_{X3}/\\lambda_{\\Lambda}. Blue < 1; orange and black frames > 1. Fixed section vectors for each topology.",
+      "DisplayText": "Cells: \\lambda_{X3}/\\lambda_{\\Lambda}. Blue < 1. Orange and black frames > 1. Each topology has fixed sections."
+    },
+    {
+      "FigureID": "F16",
+      "SourceText": "LC3 at 30 degrees; markers are exact beam-column evaluations. Facets connect sampled states.",
+      "DisplayText": "LC3 at 30 degrees. Markers give exact beam column evaluations and facets connect sampled states."
+    },
+    {
+      "FigureID": "F17",
+      "SourceText": "First-to-first L^2 MAC",
+      "DisplayText": "L^2 MAC of adjacent first modes"
+    },
+    {
+      "FigureID": "F17",
+      "SourceText": "Fixed P_0; k_2 = 2500 kN m/rad; C005 fixed sections; common physical-displacement L^2 metric.",
+      "DisplayText": "C005 fixed sections with P_0 and k_2 = 2500 kN m/rad fixed. A common displacement L^2 metric is used."
+    },
+    {
+      "FigureID": "F17",
+      "SourceText": "e-f: X3 blue / \\Lambda orange; filled or solid 30 degrees / open or dashed 60 degrees.",
+      "DisplayText": "e and f: X3 blue / \\Lambda orange. Filled or solid: 30 degrees. Open or dashed: 60 degrees."
+    },
+    {
+      "FigureID": "F17",
+      "SourceText": "e  First-mode identity across adjacent states",
+      "DisplayText": "e  First mode identity across adjacent states"
+    },
+    {
+      "FigureID": "F17",
+      "SourceText": "a-d horizontal axes: k_3 (kN m/rad). Colours: discrete labels; circles: smallest eigenvalue.",
+      "DisplayText": "a to d horizontal axes: k_3 (kN m/rad). Colours show discrete labels and circles mark the first eigenvalue."
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "Own-field finite difference",
+      "DisplayText": "Own field finite difference"
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "Upper-envelope gap (%)",
+      "DisplayText": "Gap to upper envelope (%)"
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "The spring constitutive matrix is diagonal; interaction arises through the structural response and critical modes.",
+      "DisplayText": "The spring matrix is diagonal. Interaction arises through the structural response and critical modes."
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "a-b: C005, 30/60 degrees; c: \\Lambda, 30 degrees. d: common N = 5, LC3 at 30 degrees, fixed designs.",
+      "DisplayText": "a and b: C005 at 30/60 degrees. c: \\Lambda at 30 degrees. d: fixed designs with N = 5 under LC3 at 30 degrees."
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "D01: circles, solid; D04: squares, dashed.",
+      "DisplayText": "D01: circles, solid. D04: squares, dashed."
+    },
+    {
+      "FigureID": "F18",
+      "SourceText": "a  Gap to the two-slice upper envelope",
+      "DisplayText": "a  Gap to the upper envelope from two slices"
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "Selected fixed designs; elapsed times cover complete-envelope evaluation.",
+      "DisplayText": "Elapsed times cover complete envelope evaluation for selected fixed designs."
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "12 paired states; 24 fresh envelopes.",
+      "DisplayText": "12 paired states evaluated in 24 fresh envelopes."
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "Direct-bin sum",
+      "DisplayText": "Direct sum over bins"
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "Original-product correction; fallback retained",
+      "DisplayText": "Correct using original products and retain fallback"
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "c  Exact knee-partition replacement",
+      "DisplayText": "c  Exact replacement using knee partitions"
+    },
+    {
+      "FigureID": "F19",
+      "SourceText": "Nested times; cold input read included.",
+      "DisplayText": "Nested times include cold input reading."
+    },
+    {
+      "FigureID": "F20",
+      "SourceText": "Member index (topology-specific)",
+      "DisplayText": "Member index within each topology"
+    },
+    {
+      "FigureID": "F20",
+      "SourceText": "Panels c-d: D01 N06. O: (0, \\infty); F: (2500, 2500) kN m/rad. Fixed 0.5 deg load grid.",
+      "DisplayText": "Panels c and d: D01 N06. O: (0, \\infty), F: (2500, 2500) kN m/rad. Fixed 0.5 deg load grid."
+    },
+    {
+      "FigureID": "F20",
+      "SourceText": "All at I end; global controls unchanged.",
+      "DisplayText": "Changes occur at end I. Global controls stay fixed."
+    },
+    {
+      "FigureID": "F20",
+      "SourceText": "10 changed; 144/144 envelopes accepted.",
+      "DisplayText": "10 changed and 144/144 envelopes accepted."
+    },
+    {
+      "FigureID": "F20",
+      "SourceText": "a  Nested material-point sampling",
+      "DisplayText": "a  Nested sampling of material points"
+    }
+  ]
+}

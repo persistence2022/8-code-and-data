@@ -1,0 +1,259 @@
+[
+  {
+    "FigureID": "F01",
+    "Label": "Fig. 1",
+    "Stem": "figures\\F01_workflow\\F01_workflow",
+    "Placement": "main",
+    "PlotPrograms": [
+      "code\\figures\\build_workflow_diagram.m"
+    ],
+    "NativeFormat": "PPTX"
+  },
+  {
+    "FigureID": "F16",
+    "Label": "Fig. 2",
+    "Stem": "figures\\F16_biaxial_response\\F16_biaxial_response",
+    "Placement": "main",
+    "PlotPrograms": [
+      "code\\figures\\build_figure16_biaxial_response.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F17",
+    "Label": "Fig. 3",
+    "Stem": "figures\\F17_modal_paths\\F17_modal_paths",
+    "Placement": "main",
+    "PlotPrograms": [
+      "code\\figures\\build_figure17_modal_paths.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F21",
+    "Label": "Fig. 4",
+    "Stem": "figures\\F21_restraint_map\\F21_restraint_map",
+    "Placement": "main",
+    "PlotPrograms": [
+      "code\\figures\\build_figure21_restraint.m",
+      "code\\figures\\figure_start.m",
+      "code\\figures\\study_export_figure.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F22",
+    "Label": "Fig. 5",
+    "Stem": "figures\\F22_common_restraint\\F22_common_restraint",
+    "Placement": "main",
+    "PlotPrograms": [
+      "code\\figures\\build_figure22_common.m",
+      "code\\figures\\figure_start.m",
+      "code\\figures\\study_export_figure.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F04",
+    "Label": "Fig. S1",
+    "Stem": "figures\\F04_new_domain_bounds\\F04_new_domain_bounds",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure04_domain.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F02",
+    "Label": "Fig. S2",
+    "Stem": "figures\\F02_geometry_coverage\\F02_geometry_coverage",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure02_geometry.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m",
+      "code\\figures\\build_panel_sources.py"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F12",
+    "Label": "Fig. S3",
+    "Stem": "figures\\F12_search_and_qualification\\F12_search_and_qualification",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure12_search_cost.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F05",
+    "Label": "Fig. S4",
+    "Stem": "figures\\F05_physical_restraint\\F05_physical_restraint",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure05_physical.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F06",
+    "Label": "Fig. S5",
+    "Stem": "figures\\F06_cross_intervention\\F06_cross_intervention",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure06_intervention.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F07",
+    "Label": "Fig. S6",
+    "Stem": "figures\\F07_dual_axis_mechanisms\\F07_dual_axis_mechanisms",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure07_dual_axis.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F08",
+    "Label": "Fig. S7",
+    "Stem": "figures\\F08_independent_validation\\F08_independent_validation",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure08_validation.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F19",
+    "Label": "Fig. S8",
+    "Stem": "figures\\F19_efficiency\\F19_efficiency",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure19_efficiency.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m",
+      "code\\figures\\build_panel_sources.py"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F20",
+    "Label": "Fig. S9",
+    "Stem": "figures\\F20_fatigue_sampling\\F20_fatigue_sampling",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure20_fatigue_sampling.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m",
+      "code\\figures\\build_panel_sources.py"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F03",
+    "Label": "Fig. S10",
+    "Stem": "figures\\F03_mass_certificates\\F03_mass_certificates",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure03_certificates.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m",
+      "code\\figures\\build_panel_sources.py"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F15",
+    "Label": "Fig. S11",
+    "Stem": "figures\\F15_comparison_modes\\F15_comparison_modes",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure15_comparison_modes.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m",
+      "code\\figures\\build_panel_sources.py"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F09",
+    "Label": "Fig. S12",
+    "Stem": "figures\\F09_continuous_direction\\F09_continuous_direction",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure09_continuous.m",
+      "code\\figures\\build_inherited_figures.m",
+      "code\\figures\\apply_panel_design.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F24",
+    "Label": "Fig. S13",
+    "Stem": "figures\\F24_sizing_paths\\F24_sizing_paths",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure24_starts.m",
+      "code\\figures\\figure_start.m",
+      "code\\figures\\study_export_figure.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F25",
+    "Label": "Fig. S14",
+    "Stem": "figures\\F25_axis_interaction\\F25_axis_interaction",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure25_interaction.m",
+      "code\\figures\\figure_start.m",
+      "code\\figures\\study_export_figure.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  },
+  {
+    "FigureID": "F26",
+    "Label": "Fig. S15",
+    "Stem": "figures\\F26_mode_bound\\F26_mode_bound",
+    "Placement": "supplementary",
+    "PlotPrograms": [
+      "code\\figures\\build_figure26_modes.m",
+      "code\\figures\\figure_start.m",
+      "code\\figures\\study_export_figure.m",
+      "code\\figures\\finish_panel_axes.m"
+    ],
+    "NativeFormat": "FIG"
+  }
+]

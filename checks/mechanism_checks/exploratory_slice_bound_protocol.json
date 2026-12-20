@@ -1,0 +1,6 @@
+{
+ "ProtocolType": "Finite upper bounds at fixed reference forces",
+ "Analysis": "For each primary fixed-P0 point compare exact factor with minimum of high-k3 and high-k2 slice factors at100000 kNm/rad; report upper-gap, own/P0 response and signed log secants/mixed differences.",
+ "Rationale": "Distinguish orthogonally polarized lower-envelope control from strong system nonseparability; no k23 constitutive coupling is introduced.",
+ "NewSolves": 0
+}

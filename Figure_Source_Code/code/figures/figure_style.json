@@ -1,0 +1,95 @@
+{
+  "purpose": "Publication figures for the same lattice-substructure article; scientific updates require data provenance.",
+  "final_width_mm": 180,
+  "font_family": "Times New Roman",
+  "colours": {
+    "X3": "#0072B2",
+    "Lambda": "#D55E00",
+    "teal": "#007F66",
+    "purple": "#77558E",
+    "sky": "#56A4C5",
+    "ink": "#17242E",
+    "reference": "#68747D",
+    "original": "#9AA5AD",
+    "structure": "#C7D0D5",
+    "grid": "#DCE2E6"
+  },
+  "distinction_redundancy": "Topologies also use labels and marker/line distinctions; states are never encoded by colour alone.",
+  "native_outputs": [
+    "MATLAB .fig with real graphics objects",
+    "vector PDF",
+    "vector SVG",
+    "MATLAB source .m",
+    "input data and provenance manifest"
+  ],
+  "preview_only": "PNG is a screen preview. PDF, EMF and SVG are publication vector outputs.",
+  "prohibited": [
+    "generative raster",
+    "screenshots as scientific figures",
+    "renamed raster/vector/native formats",
+    "invented values",
+    "unlabelled inheritance"
+  ],
+  "panel_label_format": "Bold parenthesized lowercase letters at the upper left of each panel",
+  "panel_titles": "Retained only for the methodology figure",
+  "target_display_width_mm": 170,
+  "font_sizes_pt_at_target": {
+    "family": "Times New Roman",
+    "axis_label_pt": 9.5,
+    "tick_legend_pt": 9,
+    "annotation_pt": 9,
+    "panel_label_pt": 11,
+    "panel_label_bold": true,
+    "office_math_family": "Cambria Math"
+  },
+  "line_width_pt_at_target": {
+    "primary": 1.25,
+    "auxiliary": 0.9,
+    "bound_interval": 1.25,
+    "summary": 1.5,
+    "reference": 0.75,
+    "axes": 0.65,
+    "table_rule": 0.5,
+    "ordinary_structure": 0.65,
+    "undeformed_geometry": 0.4,
+    "flow": 0.95,
+    "region_border": 0.55
+  },
+  "mechanism_colours": {
+    "direct_spring": "#007F66",
+    "axial_redistribution": "#D55E00",
+    "net": "#17242E"
+  },
+  "energy_component_colours": {
+    "M2": "#007F66",
+    "M3": "#77558E"
+  },
+  "restraint_colours": {
+    "original": "#9AA5AD",
+    "250": "#56A4C5",
+    "2500": "#007F66",
+    "25000": "#77558E",
+    "infinity": "#17242E"
+  },
+  "source_scale": 1.0588235294117647,
+  "continuous_maps": {
+    "F15_energy": {
+      "map": "batlow",
+      "input": "log10(member bending energy fraction)",
+      "limits": [
+        -7,
+        -0.5228787452803376
+      ],
+      "low_label": "at or below 1e-7",
+      "high_fraction": 0.3,
+      "shared_across_panels": true,
+      "linewidth_pt": "0.55 + 0.8*v where v is normalized log energy within the common limits"
+    },
+    "F16_ratio": {
+      "map": "vik",
+      "centre": 1,
+      "limits": "1 plus or minus max(abs(all compared ratios minus 1))",
+      "shared_across_panels": true
+    }
+  }
+}

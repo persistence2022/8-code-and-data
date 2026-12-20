@@ -1,0 +1,10 @@
+{
+ "Purpose": "End compression in the original restraint state",
+ "CaseID": "D01_N06_T1",
+ "Subsegment": 225,
+ "LoadRow": 3,
+ "OtherTopology": "D01_N06_T4",
+ "Connection": "original k2=0 k3=Inf",
+ "Units": "Compression in N and rotational stiffness in kN m/rad",
+ "Scope": "Sector bounds use the largest end compression in each numerical subsegment."
+}

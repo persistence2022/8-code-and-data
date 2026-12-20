@@ -1,0 +1,37 @@
+{
+ "Question": "Can partitioning load rows and wind direction recover positive energy when a full-circle componentwise compression bound loses positivity on actual fixed tower designs?",
+ "Designs": [
+  "D01_N06_T1",
+  "D01_N06_T4"
+ ],
+ "DesignSelection": "Existing development examples from Figure9, retaining each completed common section vector.",
+ "ReferenceFactor": "Inherited Figure9 n4 full-circle comparison-factor lower endpoint for each topology, used only to select new test load multipliers.",
+ "RelativeFactorMultipliers": [
+  1.02,
+  1.1
+ ],
+ "Segments": [
+  4,
+  8
+ ],
+ "N8Rule": "Repeat the first multiplier only; retain results even if the predicate changes with mesh.",
+ "AngleSectorWidths_deg": [
+  360,
+  90,
+  30,
+  10
+ ],
+ "Connection": "original k2=0, k3=Inf kNm/rad per physical member end",
+ "Loads": "All16 original load rows; proportional factor scales the signed frozen field including gravity.",
+ "PrimaryOutputs": [
+  "RootBoxPass",
+  "AdaptivePass",
+  "Trials",
+  "UnresolvedLeaves",
+  "MinimumCoveredAngle_deg",
+  "QualificationSeconds"
+ ],
+ "SupportRule": "At least one actual tower case has root=false and adaptive=true with360-degree coverage for every load row; report every tested case and multiplier.",
+ "NumericalChecks": "Fresh harmonics and operators; passing sector coverage without overlaps; direct harmonic samples within bounds; unchanged used source bytes; n4/n8 predicate comparison.",
+ "Interpretation": "The multipliers test sufficient positive energy of the specified comparison operators. Mass qualification retains its unit factor."
+}

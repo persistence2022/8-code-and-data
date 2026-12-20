@@ -1,0 +1,15 @@
+{
+ "Schema": 1,
+ "ProtocolID": "study-c005-physical-springs",
+ "Cases": ["C005_T1", "C005_T4"],
+ "LoadCase": 3,
+ "AnglesDeg": [0,30,60,90,120,150,180,210,240,270,300,330],
+ "PhysicalM2_kNm": ["0","250","1000","2500","10000","100000","Inf"],
+ "M3SensitivityM2_kNm": ["2500","Inf"],
+ "M3SensitivityM3_kNm": ["2500","25000"],
+ "NumericalSegments": 4,
+ "MeshCheckSegments": 8,
+ "CriticalModeCount": 6,
+ "IndependentConfirmation": false,
+ "MaximumFormalN4States": 552
+}

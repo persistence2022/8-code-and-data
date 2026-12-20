@@ -1,0 +1,13 @@
+PairID,FamilyID,Split,TopologyA,TopologyB,Edge,Nseg,Db_mm,Eta,ObservedMargin,TargetStatus,TargetTrusted,UsedForTraining,EligibilityReason,CVFold
+D01_eta0.4_T1minusT4,D01,development,1,4,4,4,16000,0.4,-0.298164759589752,finite-budget-qualified,1,1,qualified-common-cohort,1
+D02_eta0.5_T1minusT4,D02,development,1,4,4,6,16000,0.5,-0.155591871038798,finite-budget-qualified,1,1,qualified-common-cohort,2
+D03_eta0.6_T1minusT4,D03,development,1,4,4,4,18000,0.6,-0.117420243331491,finite-budget-qualified,1,1,qualified-common-cohort,3
+D04_eta0.7_T1minusT4,D04,development,1,4,4,6,18000,0.7,-0.0133812086369008,finite-budget-qualified,1,1,qualified-common-cohort,4
+D05_eta0.4_T1minusT4,D05,development,1,4,4,3,20000,0.4,-0.348357690279049,finite-budget-qualified,1,1,qualified-common-cohort,5
+D06_eta0.5_T1minusT4,D06,development,1,4,4,5,20000,0.5,-0.0360001369623589,finite-budget-qualified,1,1,qualified-common-cohort,1
+D07_eta0.6_T1minusT4,D07,development,1,4,6,5,16000,0.6,-0.391832899420966,finite-budget-qualified,1,1,qualified-common-cohort,2
+D08_eta0.7_T1minusT4,D08,development,1,4,6,9,16000,0.7,-0.0046928639706457,finite-budget-qualified,1,1,qualified-common-cohort,3
+D09_eta0.4_T1minusT4,D09,development,1,4,6,5,18000,0.4,-0.460007107446691,finite-budget-qualified,1,1,qualified-common-cohort,4
+D10_eta0.5_T1minusT4,D10,development,1,4,6,8,18000,0.5,-0.176983078525583,finite-budget-qualified,1,1,qualified-common-cohort,5
+D11_eta0.6_T1minusT4,D11,development,1,4,6,5,20000,0.6,-0.163433672287981,finite-budget-qualified,1,1,qualified-common-cohort,1
+D12_eta0.7_T1minusT4,D12,development,1,4,6,8,20000,0.7,0.0461461459469091,finite-budget-qualified,1,1,qualified-common-cohort,2

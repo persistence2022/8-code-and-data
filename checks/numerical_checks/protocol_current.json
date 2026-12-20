@@ -1,0 +1,35 @@
+{
+ "Schema": "fatigue envelope equivalence protocol",
+ "CandidateOptimization": "Seven independent load-pattern solves and exact linear combination for actual load combinations, retaining equivalent-force residual checks and fallback iterative refinement.",
+ "InitialComparisonMatrix": {
+  "Cases": [
+   "D01_N06_T1",
+   "D01_N06_T4"
+  ],
+  "Connections_kNm": [
+   [
+    0,
+    "Inf"
+   ],
+   [
+    2500,
+    2500
+   ],
+   [
+    25000,
+    25000
+   ]
+  ],
+  "AngleSteps_deg": [
+   1,
+   0.5
+  ],
+  "Sections": "Inherited nominal witness IDs, explicitly read as inputs; every envelope is freshly recomputed"
+ },
+ "Acceptance": {
+  "ScalarAndResponseScaledTolerance": 1e-09,
+  "Decision": "Same declared feasible/infeasible result at 1+1e-6; same primary maxima and all member/group constraints. Diagnostic argmax ties may differ only when both candidates reproduce the same extremum within the declared tolerance, and must be reported.",
+  "Audits": "Equivalent-force solve residual and global equilibrium must satisfy the original configuration thresholds for every combination. All fatigue channels, spatial stations, fibre angles, angular samples, design predicates and numerical pole checks are retained."
+ },
+ "Timing": "Fresh direct function calls with no envelope-result cache. Warm both implementations in the same MATLAB process at four computational threads; use at least three paired repetitions for representative one-degree cases. Alternate execution order. Report medians and individual elapsed values, not profiler-instrumented times. Markov input caching, if warm, is shared and stated."
+}

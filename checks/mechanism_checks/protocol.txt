@@ -1,0 +1,55 @@
+MECHANICS CALCULATIONS
+
+1. C005 T1 and T4 under LC3 at wind directions 30 and 60 degrees use a 5 x 5
+   physical spring grid. Both axes take [250,1000,2500,10000,100000] kN m/rad.
+   The self-consistent axial field and the original k2=0,k3=Inf field P0 are
+   evaluated at each grid point, giving 200 requested exact states. Sections
+   and physical geometry remain fixed. Results describe the specified grid
+   points and wind directions.
+2. D01_N05 and D04_N05 use both topologies and their archived qualified
+   CommonIDs, held fixed. LC3 at 30 degrees and the 3 x 3 spring grid
+   [250,2500,25000] on both axes give 36 self-consistent states. These four
+   cases compare two shapes at the same panel count.
+3. The C005 center k2=k3=2500 is recomputed at n8 for both directions and
+   topologies using own and P0 fields, giving 8 states. P0 is recovered at n8
+   before use so that field and operator share the same numerical mesh.
+4. An independently integrated cubic Hermite Rayleigh-Ritz spectrum accompanies
+   each state. The exact stability-function threshold supplies the primary
+   factor. Positive generalized roots satisfy K q=lambda G(P) q. Integration
+   of signed-force slope energy preserves tensile terms. The first Ritz factor
+   is checked against the exact threshold and an Euler beam benchmark.
+   The smoke criterion is a 0.1 % first-factor discrepancy. Failed criteria
+   trigger diagnostic refinement and remain in the numerical record.
+5. For each C005 topology and direction, fixed P0 and k2=2500 define a path of
+   13 logarithmically spaced k3 values from 250 to 100000. The six lowest
+   positive Ritz roots are computed. Exact thresholds are checked at path
+   indices 1,7,13. Identical endpoint states reuse the corresponding grid
+   computations.
+
+Mode interpretation
+A geometry-defined centerline-displacement L2 inner product along physical
+members compares modes at adjacent stiffnesses. Report the best-permutation
+overlap, eigenvalue gap, controlling member and class, and material bending
+polarization. An isolated-branch overlap below 0.8 is ambiguous. A relative
+root gap below 1 % defines a near-degenerate cluster for subspace comparison.
+Branch correspondence uses spectral overlap together with energy distributions.
+Signed log-factor mixed differences across grid rectangles measure
+nonseparability. Own-field and P0 responses are compared at the same topology,
+direction and connection. P0 controls isolate stiffness-operator changes while
+retaining the baseline axial field. Positive-spring monotonicity at fixed P0
+checks the energy implementation.
+
+Mechanical model
+Local M2 springs modify originally released physical endpoints. Finite M3
+replaces the rigid local-M3 tie at those endpoints. Other releases remain.
+Spring stiffnesses apply per member end to relative rotations and are specified
+as parameter scenarios. The topology determines the number of member ends.
+Exact thresholds use the constant signed mean axial force on each numerical
+subsegment. The factor proportionally multiplies the complete reference field,
+including gravity. Continuous-direction sufficient tests instead use the
+conservative endpoint-maximum compression field. Bending polarization fractions
+are normalized by material bending energy.
+
+Identity and execution
+The source files, numerical inputs and configuration are hashed before and
+after execution. Unique states are indexed by design, angle, mesh, spring pair and axial field.

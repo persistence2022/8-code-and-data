@@ -1,0 +1,11 @@
+CaseID,K2_kNm,K3_kNm,SelectedAngleDeg,Family
+C005_T1,0,Inf,30,primary
+C005_T1,2500,Inf,60,primary
+C005_T1,Inf,Inf,30,primary
+C005_T1,Inf,2500,60,dual-axis
+C005_T1,Inf,25000,60,dual-axis
+C005_T4,0,Inf,30,primary
+C005_T4,2500,Inf,30,primary
+C005_T4,Inf,Inf,0,primary
+C005_T4,Inf,2500,30,dual-axis
+C005_T4,Inf,25000,0,dual-axis

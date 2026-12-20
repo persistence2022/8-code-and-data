@@ -1,0 +1,25 @@
+{
+ "Designs": [
+  "D01_N06_T1",
+  "D01_N06_T4"
+ ],
+ "K2EqualsK3_kNm_rad": [
+  2500,
+  25000
+ ],
+ "RelativeFactorMultipliers": [
+  1.1,
+  1.25,
+  1.5
+ ],
+ "AngleSectorWidths_deg": [
+  360,
+  90,
+  30,
+  10
+ ],
+ "Segments": 4,
+ "Reference": "Use the full circle factor at the same layout and spring setting from the preceding directional sweep. Recompute the harmonics for that model.",
+ "PrimaryDistinction": "Test the full circle, then load rows separately, then individual sectors. Retain all 12 combinations, with the failing rows and the deepest level.",
+ "Scope": "Exploratory sufficient-positive-energy tests in the frozen-stress elastic model, using the existing mass witnesses."
+}

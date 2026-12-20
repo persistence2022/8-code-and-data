@@ -1,0 +1,21 @@
+AssetID,ProjectNumber,ProjectLabel,ProjectPart,JournalNumber,JournalLabel,JournalPart,SourceStem
+F01,1,Fig. 1,Main,1,Fig. 1,Main,figures/F01_workflow/F01_workflow
+F16,2,Fig. 2,Main,2,Fig. 2,Main,figures/F16_biaxial_response/F16_biaxial_response
+F17,3,Fig. 3,Main,3,Fig. 3,Main,figures/F17_modal_paths/F17_modal_paths
+F21,4,Fig. 4,Main,4,Fig. 4,Main,figures/F21_restraint_map/F21_restraint_map
+F22,5,Fig. 5,Main,5,Fig. 5,Main,figures/F22_common_restraint/F22_common_restraint
+F04,S1,Fig. S1,Supplementary,S1,Fig. S1,Supplementary,figures/F04_new_domain_bounds/F04_new_domain_bounds
+F02,S2,Fig. S2,Supplementary,S2,Fig. S2,Supplementary,figures/F02_geometry_coverage/F02_geometry_coverage
+F12,S3,Fig. S3,Supplementary,S3,Fig. S3,Supplementary,figures/F12_search_and_qualification/F12_search_and_qualification
+F05,S4,Fig. S4,Supplementary,S4,Fig. S4,Supplementary,figures/F05_physical_restraint/F05_physical_restraint
+F06,S5,Fig. S5,Supplementary,S5,Fig. S5,Supplementary,figures/F06_cross_intervention/F06_cross_intervention
+F07,S6,Fig. S6,Supplementary,S6,Fig. S6,Supplementary,figures/F07_dual_axis_mechanisms/F07_dual_axis_mechanisms
+F08,S7,Fig. S7,Supplementary,S7,Fig. S7,Supplementary,figures/F08_independent_validation/F08_independent_validation
+F19,S8,Fig. S8,Supplementary,S8,Fig. S8,Supplementary,figures/F19_efficiency/F19_efficiency
+F20,S9,Fig. S9,Supplementary,S9,Fig. S9,Supplementary,figures/F20_fatigue_sampling/F20_fatigue_sampling
+F03,S10,Fig. S10,Supplementary,S10,Fig. S10,Supplementary,figures/F03_mass_certificates/F03_mass_certificates
+F15,S11,Fig. S11,Supplementary,S11,Fig. S11,Supplementary,figures/F15_comparison_modes/F15_comparison_modes
+F09,S12,Fig. S12,Supplementary,S12,Fig. S12,Supplementary,figures/F09_continuous_direction/F09_continuous_direction
+F24,S13,Fig. S13,Supplementary,S13,Fig. S13,Supplementary,figures/F24_sizing_paths/F24_sizing_paths
+F25,S14,Fig. S14,Supplementary,S14,Fig. S14,Supplementary,figures/F25_axis_interaction/F25_axis_interaction
+F26,S15,Fig. S15,Supplementary,S15,Fig. S15,Supplementary,figures/F26_mode_bound/F26_mode_bound

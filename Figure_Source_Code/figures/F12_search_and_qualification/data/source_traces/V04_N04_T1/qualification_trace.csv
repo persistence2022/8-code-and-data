@@ -1,0 +1,9 @@
+Phase,Repair,AngleStep_deg,Scenario,Mass_kg,MaxConstraintRatio,EnvelopePass,Mesh4Pass,Mesh8Pass,BoxTrials,Seconds
+nominal-commonRoleSmall,0,1,original,272855.128319423,0.974604522537305,1,NaN,NaN,NaN,3.9468484
+nominal-commonRoleMid,0,1,original,417645.405110331,0.90010911451399,1,NaN,NaN,NaN,3.0000612
+common-coarse,0,1,original,272855.128319423,0.974604522537313,1,1,NaN,1,3.5289006
+common-coarse,0,1,isotropic2500,272855.128319423,0.972447694092716,1,1,NaN,1,3.5546633
+common-coarse,0,1,isotropic25000,272855.128319423,0.968643529759737,1,1,NaN,1,3.5553365
+common-final,0,0.5,original,272855.128319423,0.974604522537313,1,1,1,2,7.194265
+common-final,0,0.5,isotropic2500,272855.128319423,0.972447694092716,1,1,1,2,7.3755763
+common-final,0,0.5,isotropic25000,272855.128319423,0.968643529759737,1,1,1,2,7.3280779
