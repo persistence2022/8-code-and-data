@@ -17,6 +17,8 @@ The first command verifies lengths and SHA-256 digests against `package_files.cs
 
 For Tables S22–S24, the geometric work test, the brace stiffness distribution and Figure 7, see the sections on independent tower solutions, modal interpolation, member scales and Figure 7 below.
 
+For Tables 5 and 6 and Tables S25 and S26, use the final sections on modal sampling and governing loads. They also cover the continuous bounds, the work comparison in Section S9.7 and the fatigue sensitivity in Section S6.1.
+
 ## C005 spring ranges
 
 Run `python -B range_example.py` to read `extended/mechanics/results/c005_rectangles.csv` and print the results for equilibrium at both mesh densities and for the fixed-force field P0 at four subsegments. The script uses the Python standard library.
@@ -437,3 +439,67 @@ python -B extended/work_projection/figure7.py extended/modal_study ../recheck/Fi
 ```
 
 The three views use a common orthographic projection of the member centrelines in `centerlines.csv` with a display amplitude of 7 m. The orange member has the greatest fraction of material bending energy in `states.csv`. Panel (d) uses the same table. Panel (e) includes all 21 points of `path.csv`, including the three basis settings. The error summaries in Table S24 exclude these three settings.
+
+## Biaxial response, work quotients and modal sampling
+
+Run the following command from the data package root with Python 3.10 or later. It uses the standard library and writes three sets of observations and summaries.
+
+```text
+python -B extended/comparisons/compare.py ../recheck/comparisons
+```
+
+* `biaxial.csv` compares HH at equilibrium with two scalar estimates and a fresh HH eigenvalue solution at LL forces. The product estimate is HL × LH / LL and the additive estimate is HL + LH − LL. The 96 pairs use eight subsegments, LC3 and angles of 30° and 60°.
+* `work.csv` compares the first-order expression and the full quotient for the same mode at the target stiffness and LL forces. DeltaG is the fractional change in geometric work. BelowLL and BelowTarget use the lower endpoints of the equilibrium brackets. A value below the target lower endpoint rules out an upper bound.
+* `paths.csv` uses the eight-subsegment Ritz model at fixed LL forces for LC3 at 30°. The path runs from LH to HL. Two uses both endpoints. Quarter, Midpoint and ThreeQuarter add one mode at 0.25, 0.50 and 0.75, respectively. Five uses all five modes. In `paths_summary.csv`, the Midpoint grid excludes 0, 0.5 and 1 (72 points). The Common grid also excludes 0.25 and 0.75 (64 points). Chord interpolates the adjacent sampled factors. Quadratic fits the endpoint and midpoint factors. Minimax is the harmonic mean of the chord and Ritz bounds. The two error bounds apply to the discrete model and can be evaluated without the reference factor at the query point.
+
+ErrorPct columns report 100 times the signed difference divided by the reference factor. Summaries use absolute errors. Above5Pct counts observed errors above 5%. BoundAtMost5Pct counts cases with an error bound at or below 5%. Blank cells indicate inapplicable quantities.
+
+To recompute `anchor_factors.csv` in MATLAB R2024b, use the same package root and run
+
+```matlab
+addpath(fullfile(pwd,'extended','comparisons'))
+compare_anchors(fullfile(fileparts(pwd),'recheck','anchors'))
+```
+
+Then append `--anchors ../recheck/anchors/anchor_factors.csv` to the Python command. The MATLAB calculation checks the five sampled factors and the three-mode midpoint results against `extended/modal_study/path.csv` and solves the projected problems for all 21 settings per tower.
+
+For the bounds over the full parameter interval, run
+
+```text
+python -B extended/comparisons/path_envelope.py ../recheck/comparisons
+```
+
+This command accepts the same `--anchors` option. For each fixed basis, it uses only the 21 reduced factors. At a basis sample the reduced and full Ritz factors coincide, so consecutive basis samples define the lower chord. The reduced factor is concave. Extending the secants from the adjacent grid cells into the current cell gives upper bounds. The smaller extension defines the upper envelope, with one extension at each end of the path. The ratio of the envelope to the chord is monotone or constant on each affine piece. The calculation tests the cell endpoints and any interior intersection of the extensions. Each row of `path_envelope.csv` reports the largest error bounds in one cell. EnvelopePeakT locates the maximum of the bound. Take the maximum over all 20 cells for a tower and basis to recover the path bound. The calculation assumes fixed forces and the same finite Ritz space throughout. The bounds concern approximation error in that model and are evaluated in floating-point arithmetic.
+
+## Comparing a mode before and after a change of restraint
+
+Run these commands from the package root.
+
+```text
+python -B extended/comparisons/mode_change.py --output ../recheck/comparisons
+python -B extended/comparisons/stress_bounds.py ../recheck/comparisons
+```
+
+The mode calculation joins the two fixed-force mode calculations and the equilibrium signs by design, direction and target. `mode_change.csv` gives all 192 steps from LL. Both fixed-force gains use the LL Ritz factor as denominator. Work changes use the original geometric work of each trial field. `mode_change_summary.csv` groups the 77 equilibrium decreases by layout. MAC compares translations integrated over member spans. PP denotes percentage points.
+
+The stress calculation reads the 144 scenario records in `results/mass_sampling/full_witness_sampling`. For each row, `stress_bounds.csv` brackets the maximum Miner sum when all nominal stress ranges increase by 1% and counts and sections stay fixed. The continuous two-slope curve gives multipliers of 1.01 cubed and 1.01 to the fifth power. The stress multiplier in Eq. (S55) is the product 1.10 × 1.15 × 1.00. The sensitivity test is applied separately.
+
+## Governing loads and candidate directions
+
+From the package root in MATLAB R2024b, select an output directory outside the package and run
+
+```matlab
+out = fullfile(fileparts(pwd),'recheck','sectors');
+addpath(fullfile(pwd,'extended','controls'))
+refine_controls(pwd,out)
+```
+
+The calculation reads the eight-subsegment polygon results. Each of 16 tower and stiffness combinations uses 14 distinct load vectors over the full circle. The initial lower and upper endpoints include an outward relative allowance of 1e-7. In each of six refinements the midpoint search uses a relative tolerance of 1e-8. The exclusion test uses the current upper bound times 1 + 1e-7. Bisection over the retained triangles uses a relative stopping width of 1e-7.
+
+To assemble the three summary tables from the supplied sector files, run
+
+```text
+python -B extended/controls/summarise_controls.py extended/controls ../recheck/controls
+```
+
+For the MATLAB results replace the first directory argument with `../recheck/sectors`. The sector tables retain all candidate arcs. The column UpperAngle_deg identifies a direction tested for the upper bound. The script verifies that the four quadrants repeat before folding angles modulo 90° in `critical_sectors.csv`. Row 3 represents rows 3 and 5. The files `envelope_changes.csv` and `product_errors.csv` propagate the factor brackets into percentage changes and signed product errors.
