@@ -1,4 +1,4 @@
-# Biaxial joint restraint and elastic buckling of lattice wind turbine towers
+# Incompatible buckling modes at nearly equal critical loads in lattice wind turbine towers
 
 Repository location [https://github.com/persistence2022/8-code-and-data.git](https://github.com/persistence2022/8-code-and-data.git)
 
@@ -16,6 +16,8 @@ python -B extended/reproduce_tables.py --output ../recheck
 The first command verifies lengths and SHA-256 digests against `package_files.csv`. The second reconstructs 29 tables from the supplied numerical results, checks the ten regenerated Abaqus input decks against their recorded digests and writes `../recheck/table_checks.csv`. It compares headers, row order and text fields exactly. Both the absolute and relative tolerances for numeric fields are 1e-10. This stage uses retained results, including the Abaqus roots. It launches no finite element solver. The sections below describe separate solver reruns.
 
 For Tables S22–S24, the geometric work test, the brace stiffness distribution and Figure 7, see the sections on independent tower solutions, modal interpolation, member scales and Figure 7 below.
+
+For Tables S27 and S28, see the [equilibrium calculations](extended/equilibrium/README.md) and [mechanical comparisons](extended/mechanical_controls/README.md). They give the inputs, output columns and commands for Sections S9.11 and S9.12.
 
 For Tables 5 and 6 and Tables S25 and S26, use the final sections on modal sampling and governing loads. They also cover the continuous bounds, the work comparison in Section S9.7 and the fatigue sensitivity in Section S6.1.
 
@@ -430,15 +432,16 @@ refine_mode(root,out);
 * `members.csv` and `readapted_members.csv` resolve these contributions in the four towers of Tables S22–S24. Classes 1, 2 and 3 denote legs, braces and crossbars. Axial force in kN is positive in compression. MeanDeltaP_kN is the change averaged over the member. WorkPct uses the individual subsegment forces and the integrals of squared transverse slopes. Its denominator is total signed geometric work on that field at LL forces. BendingPct refers to all material bending energy in the tower.
 * `refined.csv` retains the original eight-subsegment force distributions at both LL and HL in the six-panel V04 X3 case at 60 degrees. It varies the number of cubic Hermite subsegments per span. Each new subsegment carries the two parent values in the two respective work integrals. The additional calculations use the same force distributions as the original eight-subsegment test.
 
-## Figure 7
+## Figure 7 and graphical abstract
 
-The editable source is `Figure_Source_Code/PowerPoint/Figure_7.pptx`. To reconstruct the slide, PDF and EMF, create a new output folder and run the command below with Microsoft PowerPoint for Windows and Python with pywin32. The PowerPoint output filename must be unused.
+The editable sources are [Figure 7](Figure_Source_Code/PowerPoint/Figure_7.pptx) and the [graphical abstract](Figure_Source_Code/PowerPoint/Graphical_Abstract.pptx). To reconstruct both slides and PDFs and the Figure 7 EMF, create a new output folder and run the commands below with Microsoft PowerPoint for Windows and Python with pywin32. The PowerPoint output filename must be unused.
 
 ```text
 python -B extended/work_projection/figure7.py extended/modal_study ../recheck/Figure_7.pptx
+python -B extended/work_projection/graphical_abstract.py extended/modal_study ../recheck/Graphical_Abstract.pptx
 ```
 
-The three views use a common orthographic projection of the member centrelines in `centerlines.csv` with a display amplitude of 7 m. The orange member has the greatest fraction of material bending energy in `states.csv`. Panel (d) uses the same table. Panel (e) includes all 21 points of `path.csv`, including the three basis settings. The error summaries in Table S24 exclude these three settings.
+The three views use a common orthographic projection of the member centrelines in `centerlines.csv` with a display amplitude of 7 m. The orange member has the greatest fraction of material bending energy in `states.csv`. Panel (d) uses the same table. Panel (e) compares the tower with the isolated column at 21 stiffness settings in [brace_path.csv](extended/mechanical_controls/brace_path.csv). Panel (f) includes all 21 points of `path.csv`, including the three basis settings. The error summaries in Table S24 exclude these three settings.
 
 ## Biaxial response, work quotients and modal sampling
 
@@ -503,3 +506,10 @@ python -B extended/controls/summarise_controls.py extended/controls ../recheck/c
 ```
 
 For the MATLAB results replace the first directory argument with `../recheck/sectors`. The sector tables retain all candidate arcs. The column UpperAngle_deg identifies a direction tested for the upper bound. The script verifies that the four quadrants repeat before folding angles modulo 90° in `critical_sectors.csv`. Row 3 represents rows 3 and 5. The files `envelope_changes.csv` and `product_errors.csv` propagate the factor brackets into percentage changes and signed product errors.
+
+
+## Endpoint equilibrium and member calculations
+
+For Eq. (22) and Table S27, use [equilibrium_bounds.m](extended/equilibrium/equilibrium_bounds.m). Each of the two meshes has 96 independently equilibrated pairs. In each row the midpoint lower bound in percent is 100 times twice AuxiliaryFactor divided by the sum of LH and HL, minus 100. The file [minimax.csv](extended/equilibrium/minimax.csv) compares the optimised lower estimate with a feasible trial field for V03 with chevron bracing at 30°. Intermediate weights specify auxiliary matrices. The fixed-force path calculations for Eqs. (23) and (24) use a different construction.
+
+For the paired rankings, Fig. 7e and Table S28, use [controls.py](extended/mechanical_controls/controls.py). A state labelled LL or HH in the fixed-force comparison identifies the source of the axial forces. The mixed spring settings are LH and HL throughout. For the isolated brace the input force is the mean of the eight subsegment forces at LL. The nominal axial yield scale includes proportional scaling of self-weight.
